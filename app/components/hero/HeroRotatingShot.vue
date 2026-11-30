@@ -38,13 +38,14 @@ const props = defineProps({
         src: "/canvas/chatlab_2.webp",
         alt: "Photoreka infinite canvas with an AI chat docked to the board",
       },
-      {
-        src: "/home/hero_dashboard.webp",
-        alt: "Photoreka dashboard: world map, scores, genres and photographic patterns of a library",
-      },
+
       {
         src: "/home/portfolio_desktop_4.webp",
         alt: "AI photo portfolio built with Photoreka",
+      },
+      {
+        src: "/home/dashboard.webp",
+        alt: "Photoreka dashboard: world map, scores, genres and photographic patterns of a library",
       },
     ],
   },
