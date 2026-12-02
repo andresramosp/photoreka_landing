@@ -90,6 +90,29 @@
       </div>
     </section>
 
+    <!-- ── Sample rankings (PICKS_SHOWCASE in the API) ─────────────── -->
+    <section v-if="examples.length" id="examples" class="lx-section">
+      <div class="lx-container">
+        <SectionIntro eyebrow="Real rankings" align="center">
+          <template #title>
+            See a whole shoot, <em class="lx-accent">ranked.</em>
+          </template>
+          <p>
+            These are real Picks orders of hundreds of photos. Open one to browse the full
+            ranking, switch juries and read the critique of every frame, exactly as you would
+            see your own.
+          </p>
+        </SectionIntro>
+        <PicksExampleRankings :examples="examples" />
+        <p v-reveal="200" class="pkl-contests">
+          Ready for your own?
+          <a :href="PICKS_TRIAL_URL" target="_blank" class="lx-inline-link" @click="trackTrial('examples')">
+            Try it free with {{ PICKS_FREE_TRIAL_PHOTOS }} photos →
+          </a>
+        </p>
+      </div>
+    </section>
+
     <!-- ── Critique ────────────────────────────────────────────────── -->
     <section id="critique" class="lx-section">
       <div class="lx-container pkl-critique">
@@ -286,6 +309,7 @@ import {
 } from "~/utils/picksShowcase";
 import { trackUserAction } from "~/utils/analytics";
 import CritiqueSection from "~/components/critique/CritiqueSection.vue";
+import PicksExampleRankings from "~/components/picks/PicksExampleRankings.vue";
 
 useSEO("ai_photo_picks");
 
@@ -297,13 +321,16 @@ const { themeMode } = useTheme();
 const mounted = ref(false);
 const siteLight = computed(() => mounted.value && themeMode.value === "light");
 
-const navLinks = [
+const { examples } = await usePicksExamples();
+
+const navLinks = computed(() => [
   { label: "Juries", target: "juries" },
+  ...(examples.value.length ? [{ label: "Examples", target: "examples" }] : []),
   { label: "Critique", target: "critique" },
   { label: "How it works", target: "how-it-works" },
   { label: "Pricing", target: "pricing" },
   { label: "FAQ", target: "faq" },
-];
+]);
 
 const formatCount = (n) => new Intl.NumberFormat("en-US").format(n);
 // Up to three decimals: the per-photo price is a fraction of a cent.
