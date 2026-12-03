@@ -65,6 +65,1203 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "embed-interactive-photo-gallery-website",
+    title:
+      "How to Embed an Interactive Photo Gallery on Your Website (Squarespace, WordPress, Wix, Webflow)",
+    seoTitle: "How to Embed an Interactive Photo Gallery on Your Website",
+    excerpt:
+      "Step-by-step instructions for adding an embed code to Squarespace, WordPress, Wix and Webflow, which plans allow an iframe, and where an embedded photo map fits next to a portfolio.",
+    description:
+      "Add an embedded photo gallery to Squarespace, WordPress, Wix or Webflow: step-by-step iframe instructions, which plans allow embed code, and sizing tips.",
+    keywords:
+      "embed photo gallery on website, photo gallery embed code, embed interactive photo gallery, add iframe to squarespace, squarespace code block iframe, add iframe to wordpress, wordpress.com custom html iframe, add iframe to wix, wix embed html, webflow code embed iframe, photo gallery widget, photography website gallery",
+    category: "Photography Tips",
+    tags: [
+      "Interactive Photo Gallery",
+      "Embed Code",
+      "Squarespace",
+      "WordPress",
+      "Wix",
+      "Webflow",
+    ],
+    coverImage: "/atlas/2d.webp",
+    publishedAt: "2026-12-03",
+    readingMinutes: 9,
+    author: { name: "Photoreka Team", role: "Product" },
+    toc: true,
+    content: [
+      {
+        type: "p",
+        html: "Most photography websites show work the same way: a grid, a slideshow, a lightbox. That's the right format for a tight edit. It is a poor one for the rest of an archive, the thousands of frames that show what you actually photograph and how long you've been at it. An <strong>interactive photo gallery</strong> that visitors explore instead of scroll can carry that, and on most website builders it goes in through a single embed code.",
+      },
+      {
+        type: "p",
+        html: "This guide shows how to add an embed code (an iframe) to Squarespace, WordPress, Wix and Webflow, which plans allow it as of December 2026, and how to size and place it. It uses Photoreka's <a href='/interactive_photo_gallery/'>shareable photo map</a> as the example, but the steps work for any iframe.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "The short answer",
+        html: "Copy the embed code, then paste it into a <strong>Code block</strong> on Squarespace (Core plan or above), a <strong>Custom HTML block</strong> on WordPress (on WordPress.com, any paid plan with hosting features activated), an <strong>Embed HTML</strong> element on Wix, or a <strong>Code Embed</strong> element on Webflow (paid site plan or Workspace). Give it the full width of the page and about 600 pixels of height. If you only need a few dozen photos in a grid, your builder's own gallery is simpler.",
+      },
+      {
+        type: "h2",
+        text: "Your Options for a Gallery, Honestly",
+        id: "your-options",
+      },
+      {
+        type: "p",
+        html: "There are three common routes, and an embedded photo map does a different job from all of them.",
+      },
+      {
+        type: "h3",
+        text: "Your Builder's Own Gallery",
+        id: "native-galleries",
+      },
+      {
+        type: "p",
+        html: "Every platform here has one, and for a curated set it's the best choice: no extra service, no extra cost, styled by your theme. Squarespace's <a href='https://support.squarespace.com/hc/en-us/articles/360035636332-Gallery-sections' target='_blank' rel='noopener'>gallery sections</a> offer grid, strip, masonry and slideshow layouts and hold up to 250 images each. Wix has the <a href='https://support.wix.com/en/article/wix-pro-gallery-adding-and-setting-up-your-gallery' target='_blank' rel='noopener'>Pro Gallery</a>, with preset or custom layouts and an expand mode for viewing items larger. WordPress's core <a href='https://wordpress.org/documentation/article/gallery-block/' target='_blank' rel='noopener'>Gallery block</a> lays out 1 to 8 columns and, with Enlarge on click, opens images in a lightbox. On Webflow, galleries are usually built with a lightbox, which Webflow's own glossary calls <a href='https://university.webflow.com/glossary/lightbox' target='_blank' rel='noopener'>a common way to feature a photo gallery</a>.",
+      },
+      {
+        type: "h3",
+        text: "WordPress Gallery Plugins",
+        id: "wordpress-plugins",
+      },
+      {
+        type: "p",
+        html: "On WordPress, plugins add layouts and selling tools. <a href='https://wordpress.org/plugins/nextgen-gallery/' target='_blank' rel='noopener'>NextGEN Gallery</a> (300,000+ active installations) has slideshow, thumbnail and image browser galleries plus albums for free, with proofing and ecommerce in Pro. <a href='https://wordpress.org/plugins/envira-gallery-lite/' target='_blank' rel='noopener'>Envira Gallery</a> and <a href='https://wordpress.org/plugins/foogallery/' target='_blank' rel='noopener'>FooGallery</a> (100,000+ each) are the other common picks. FooGallery's free version has seven layouts, including masonry and justified, and both plugins keep watermarking and WooCommerce selling for their paid versions.",
+      },
+      {
+        type: "h3",
+        text: "Gallery Widgets",
+        id: "gallery-widgets",
+      },
+      {
+        type: "p",
+        html: "Widget services such as Elfsight's <a href='https://elfsight.com/photo-gallery-widget/' target='_blank' rel='noopener'>Photo Gallery</a> let you build a gallery on their site and paste it into any builder, with seven layouts and a popup that zooms and plays a slideshow. Check the limits before you commit: according to <a href='https://elfsight.com/pricing/' target='_blank' rel='noopener'>Elfsight's pricing page</a>, the free plan allows one widget, 200 views a month and shows Elfsight branding; paid plans raise the view cap, from 5,000 views a month on Basic.",
+      },
+      {
+        type: "h3",
+        text: "Where an Embedded Photo Map Fits",
+        id: "where-a-map-fits",
+      },
+      {
+        type: "p",
+        html: "All three routes show photos you choose and arrange. A Photoreka map does something else: it shows your whole archive, up to 50,000 photos, with every photo placed next to the ones it resembles, a layout Photoreka builds from the images themselves (<a href='/blog/photo-map-by-visual-similarity/'>how similarity maps are built</a>). Visitors pan and zoom, switch between five readings (General, Narrative, Contextual, Chromatic and Technical) and watch the map rearrange, follow guides that label each dense area, and click any photo to see it larger. No GPS is needed: it's a <a href='/blog/map-of-what-not-where/'>map of what your photos show, not where they were taken</a>. We wrote about why that shape suits a large archive in <a href='/blog/catalog-3d-universe-not-a-grid/'>your catalog is a universe, not a grid</a>.",
+      },
+      {
+        type: "callout",
+        variant: "tip",
+        title: "Who should just use a native gallery or a plugin",
+        html: "If you're showing 20 to 60 chosen photos in a fixed order, use your builder's gallery. If you need client proofing, downloads or print sales, use a client gallery service or a plugin built for it (our guide to <a href='/blog/how-to-share-your-entire-photo-archive/'>sharing a whole photo archive</a> sorts out client galleries, shared albums and transfers): a Photoreka map has no proofing, favorites or download button. The map earns its place when the point is the range of the work, not one selection.",
+      },
+      {
+        type: "h2",
+        text: "Before You Start: Get the Embed Code",
+        id: "get-the-embed-code",
+      },
+      {
+        type: "p",
+        html: "In Photoreka, open the Atlas on a computer (the Share button isn't on the phone layout), choose how the map should open (reading, guides, background), press Share and publish. The first time, you also pick the username your public page lives under. You get a link to the public page and an embed code like this one:",
+      },
+      {
+        type: "p",
+        html: "<code>&lt;iframe src=&quot;https://app.photoreka.com/yourname/photo-map/embed&quot; title=&quot;Photo map&quot; width=&quot;100%&quot; height=&quot;600&quot; style=&quot;border:0;border-radius:12px&quot; loading=&quot;lazy&quot; allowfullscreen&gt;&lt;/iframe&gt;</code>",
+      },
+      {
+        type: "p",
+        html: "It's a standard iframe, so there's no plugin or script to install. <code>width=&quot;100%&quot;</code> makes it fill the block you put it in, and <code>loading=&quot;lazy&quot;</code> tells the browser not to load the map until a visitor scrolls near it. Copy it whole.",
+      },
+      {
+        type: "h2",
+        text: "Squarespace",
+        id: "squarespace",
+      },
+      {
+        type: "p",
+        html: "Squarespace's <a href='https://support.squarespace.com/hc/en-us/articles/206543167-Code-blocks' target='_blank' rel='noopener'>Code block help page</a> states that iframes and JavaScript need the <strong>Core, Plus or Advanced</strong> plan. Its <a href='https://www.squarespace.com/pricing' target='_blank' rel='noopener'>pricing page</a> puts it the same way: Basic includes a basic code block for HTML, CSS and Markdown, while the advanced code block with iframes starts at Core.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Edit the page where the map should go.",
+          "Hover over a section, click Add block (or +) and choose Code.",
+          "Click the pencil icon on the block, make sure the mode is set to HTML, and paste the embed code.",
+          "Leave Display Source off, so the code is rendered instead of shown as text.",
+          "Save, then check the page in Preview in Safe Mode or logged out. Squarespace may hide embedded code from logged-in editors as a security measure, so a blank block in the editor isn't necessarily a problem.",
+        ],
+      },
+      {
+        type: "p",
+        html: "To give the map room, put the Code block in its own section and stretch the block across the section's full width.",
+      },
+      {
+        type: "h2",
+        text: "WordPress",
+        id: "wordpress",
+      },
+      {
+        type: "h3",
+        text: "WordPress.com",
+        id: "wordpress-com",
+      },
+      {
+        type: "p",
+        html: "On WordPress.com, iframes are one of the tags that need <strong>a paid plan with hosting features activated</strong>, per its <a href='https://wordpress.com/support/wordpress-editor/blocks/custom-html-block/' target='_blank' rel='noopener'>Custom HTML block guide</a>. The guide is explicit that a paid plan alone isn't enough: you activate hosting features by installing at least one plugin. Plugin installation is now available on every paid plan (Personal, Premium, Business and Commerce), and Personal costs $4 a month before tax, billed yearly, on the <a href='https://wordpress.com/pricing/' target='_blank' rel='noopener'>pricing page</a> as of December 2026. On the free plan, the iframe is removed.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open the page or post in the editor.",
+          "Click the block inserter (+), search for HTML and choose Custom HTML.",
+          "Click Edit HTML, paste the embed code and click Update.",
+          "Publish or update the page, then view it on the live site.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Self-Hosted WordPress",
+        id: "wordpress-org",
+      },
+      {
+        type: "p",
+        html: "On a self-hosted WordPress.org site there's no plan to worry about, only user permissions. Add a <a href='https://wordpress.org/documentation/article/custom-html/' target='_blank' rel='noopener'>Custom HTML block</a> (type <code>/html</code> in an empty paragraph), click Edit HTML, paste the code (a preview appears to the right of it) and click Update. One catch: if your account lacks the <code>unfiltered_html</code> capability (a Contributor, for example), WordPress strips the iframe when the post is saved. Ask an administrator to paste the code for you.",
+      },
+      {
+        type: "h2",
+        text: "Wix",
+        id: "wix",
+      },
+      {
+        type: "p",
+        html: "Wix's help articles for the embed element don't list a plan requirement. They do set two rules: only HTTPS code is displayed, and some sites refuse to be embedded (Photoreka's embed URL is HTTPS and is built to be embedded). Wix's <a href='https://support.wix.com/en/article/wix-editor-adding-a-custom-element-to-your-site' target='_blank' rel='noopener'>Custom Element</a> is a different feature that does need a Premium plan and a connected domain; you don't need it here.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In the Wix Editor, click Add Elements, then Embed Code, then Popular Embeds, and choose Embed HTML. In Wix Studio, the path is Add Elements, then Embed &amp; Social, then Embed Code.",
+          "Select the element and click Enter Code.",
+          "Paste the embed code and click Apply.",
+          "Drag the element's handles to the size you want on the page.",
+        ],
+      },
+      {
+        type: "p",
+        html: "Wix's <a href='https://support.wix.com/en/article/wix-editor-embedding-a-site-or-a-widget' target='_blank' rel='noopener'>embedding guide</a> notes that its HTML element is itself an iframe, so the map sits inside Wix's frame. To make it fill that frame, change <code>height=&quot;600&quot;</code> to <code>height=&quot;100%&quot;</code> in the code and set the height on the element instead. In the classic Wix Editor, also open the mobile editor: Wix's <a href='https://support.wix.com/en/article/wix-editor-adding-embeds-and-custom-elements-to-your-mobile-site' target='_blank' rel='noopener'>mobile embeds article</a> warns that iframes may not fit on phones, and suggests hiding the desktop element and adding a mobile-only one if needed.",
+      },
+      {
+        type: "h2",
+        text: "Webflow",
+        id: "webflow",
+      },
+      {
+        type: "p",
+        html: "In Webflow, the <a href='https://university.webflow.com/course-lesson/custom-code-at-the-layout-level-code-embed-element' target='_blank' rel='noopener'>Code Embed element requires a paid site plan or Workspace</a>. Free sites without either can't use it.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In the Designer, create or pick the section or div where the map should live, and set its width and spacing with Webflow's layout tools.",
+          "From the Add panel, drag a Code Embed element into that container.",
+          "Paste the embed code and save.",
+          "Check the result in Preview mode or by publishing to staging.",
+        ],
+      },
+      {
+        type: "p",
+        html: "If the layout looks wrong, Webflow advises adjusting the parent elements rather than the embed code: the iframe takes its container's full width.",
+      },
+      {
+        type: "h2",
+        text: "Size and Placement Tips",
+        id: "size-and-placement",
+      },
+      {
+        type: "list",
+        items: [
+          "Give it width. A map in a narrow text column feels cramped. Use a full-width section, or the widest content width your theme allows.",
+          "Keep the height between about 500 and 700 pixels. The default 600 suits a laptop screen; on a phone, check that some of the page still shows above or below the frame.",
+          "Leave room to scroll past it on phones. The map takes drags and pinches, so don't make the frame taller than the screen.",
+          "Resize freely: the map refits whenever its frame changes size.",
+          "Put it after the portfolio, not instead of it: a curated set first (our <a href='/photography_portfolio_builder/'>portfolio builder</a> and <a href='/blog/how-to-sequence-photos/'>how to sequence photos</a> help there), then a heading such as 'The archive', one line saying what the map is, and the map below.",
+        ],
+      },
+      {
+        type: "image",
+        alt: "Close-up of a shared photo map with guides labeling each dense area",
+        caption:
+          "Inside an embed the map fills its frame and refits when the frame changes size; the guides give a first-time visitor somewhere to start.",
+        src: "/atlas/2d_detail.webp",
+      },
+      {
+        type: "h2",
+        text: "What Visitors Can and Can't Do",
+        id: "what-visitors-can-do",
+      },
+      {
+        type: "p",
+        html: "Visitors need no account and can explore on a phone. In the corner of the embed, a small label shows the map's title and your name and links to the full page, where the map also sits next to any portfolios you've published. A few limits to know first:",
+      },
+      {
+        type: "list",
+        items: [
+          "It's a snapshot. Photos you add later don't appear until you press Update with current map; the link and every embed stay the same.",
+          "Visitors can't search or filter, and they don't see EXIF metadata, locations, scores or private collections.",
+          "The photos you publish are public and shown large. Anyone with the link can see them, and anything shown on a web page can be saved by a determined visitor, so publish what you're happy to show.",
+          "Stop sharing takes the map offline, together with every embed that shows it. If you publish again later, it may get a different link, so you'd need to paste the new code.",
+          "Each account has one shared map. It's included with every Photoreka account at no extra cost; you only pay for analyzing your photos, and new accounts get 100 photos free.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "If It Doesn't Show Up",
+        id: "troubleshooting",
+      },
+      {
+        type: "list",
+        items: [
+          "Blank block in the Squarespace editor: check the page logged out or in Preview in Safe Mode, and confirm the site is on Core or above.",
+          "The iframe disappears after saving in WordPress: on WordPress.com, the plan or hosting features aren't active; on self-hosted WordPress, your user lacks <code>unfiltered_html</code>.",
+          "Cropped on Wix: the element is smaller than the code's size. Switch the code's height to 100% and size the element.",
+          "No Code Embed in Webflow: the site has no paid site plan or Workspace.",
+          "'This map isn't available' instead of the map: the map was taken offline with Stop sharing, or republished under a different link.",
+        ],
+      },
+      {
+        type: "p",
+        html: "To see what your visitors would get, open the live demo on the <a href='/interactive_photo_gallery/'>interactive photo gallery page</a>, no account needed. Narrow your browser window to roughly the width of the column you plan to use and watch the map refit, then click a photo to see what opens.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Interactive photo gallery",
+        title: "Explore a live shared map, then embed your own",
+        text: "See a real published map exactly as visitors see it, switch between the five readings and copy a sample embed code. Sharing is included with every account; new accounts get 100 photos free.",
+        buttonLabel: "Explore the live map",
+        action: "link",
+        href: "/interactive_photo_gallery/",
+      },
+    ],
+  },
+  {
+    slug: "how-to-share-your-entire-photo-archive",
+    title: "How to Share Your Entire Photo Archive (Not Just 20 Photos)",
+    excerpt:
+      "Sending files, delivering a shoot and letting people browse years of work are three different jobs, and each has its own tool. What WeTransfer, Dropbox, Google Photos and iCloud shared albums actually allow, when a client gallery is the right answer, and how to put a whole body of work online without making people scroll through a pile.",
+    description:
+      "How to share your whole photo archive: transfer limits, shared albums, client galleries, Flickr, and a shared map of thousands of photos anyone can browse.",
+    keywords:
+      "share entire photo library, share all my photos with friends, share photo archive, photography archive online, share whole photo collection, share thousands of photos, shared photo album with link, share photos without download, photo archive website",
+    category: "Photography Tips",
+    tags: [
+      "Sharing",
+      "Photo Archive",
+      "Body of Work",
+      "Interactive Photo Gallery",
+      "2D Atlas",
+    ],
+    coverImage: "/home/hero_atlas_7.jpg",
+    publishedAt: "2026-12-03",
+    readingMinutes: 8,
+    author: { name: "Photoreka Team", role: "Product" },
+    toc: true,
+    content: [
+      {
+        type: "p",
+        html: "Somebody asks to see your photos. Not the twenty on your website, not this week's post: <em>all of it</em>. A friend who wants the trip, an editor who wants to know what you have, a mentor who wants to see what you actually do. Most of us answer with a link to something too small or a folder far too big, and neither shows what years of photographing add up to.",
+      },
+      {
+        type: "p",
+        html: "The problem is that “sharing photos” covers three different jobs, and the tools that are excellent at one are clumsy at the others. Pick the job first and the tool follows.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "The short answer",
+        html: "If people need the files, send them: a transfer service or a shared album, within the limits below. If you're delivering a client shoot, use a client gallery such as Pixieset, built for proofing and downloads. If you want people to <em>browse</em> a whole body of work, you need something that organizes thousands of photos for a visitor: Flickr albums, an archive website you curate by hand, or a shared map like Photoreka's <a href='/interactive_photo_gallery/'>interactive photo gallery</a>, which lays out up to 50,000 photos by what they show. Before any of it, edit what goes in.",
+      },
+      {
+        type: "h2",
+        text: "Three Jobs That All Get Called “Sharing”",
+        id: "three-jobs",
+      },
+      {
+        type: "list",
+        items: [
+          "<strong>Sending files.</strong> The other person wants copies: to print, to keep, to post. Success means the files arrive intact.",
+          "<strong>Delivering a shoot.</strong> A client paid for a session and needs to choose, comment and download. Success means a smooth handover, often with sales attached.",
+          "<strong>Letting people browse a body of work.</strong> Nobody needs the files. They want to understand what you photograph, how much of it there is and how it hangs together. Success means a visitor finds their way through thousands of images without getting lost.",
+        ],
+      },
+      {
+        type: "p",
+        html: "The third job is the one most tools ignore, and the one an archive is actually for.",
+      },
+      {
+        type: "h2",
+        text: "When They Need the Files: Transfers and Shared Albums",
+        id: "sending-files",
+      },
+      {
+        type: "h3",
+        text: "Transfer services",
+        id: "transfer-services",
+      },
+      {
+        type: "p",
+        html: "Transfer services move a batch of files from you to someone else and then forget about them. As of December 2026, WeTransfer's free plan lets you <a href='https://wetransfer.com/help-center/subscriptions/plan-limits' target='_blank' rel='noopener'>send up to 10 transfers, or 3 GB in total, in any rolling 30-day window</a>, and free transfers <a href='https://wetransfer.com/resources/send-large-files/send-files-over-2gb' target='_blank' rel='noopener'>stay available for up to 3 days</a>. <a href='https://help.dropbox.com/share/dropbox-transfer' target='_blank' rel='noopener'>Dropbox Transfer</a> on the free Basic plan sends up to 2 GB per transfer, and the transfer expires after 7 days.",
+      },
+      {
+        type: "p",
+        html: "Do the arithmetic before you promise anyone “all of it”. At around 10 MB per full-size JPEG, 3 GB is about 300 photos. That's a trip, not an archive. Transfers are the right tool for a handful of finished files that someone will download and keep; they are the wrong tool for ten years of work, and the link is gone in days anyway.",
+      },
+      {
+        type: "h3",
+        text: "Shared albums",
+        id: "shared-albums",
+      },
+      {
+        type: "p",
+        html: "Shared albums stay put and usually allow other people to add their own photos, which is why they are the default for families and group trips. In Google Photos, <a href='https://support.google.com/photos/answer/6131416' target='_blank' rel='noopener'>anyone with the link to a shared album can view the photos and add to it</a>, and recipients can save copies to their own library.",
+      },
+      {
+        type: "p",
+        html: "Apple changed its rules with iOS 27, so check which kind of album you have. According to Apple's <a href='https://support.apple.com/en-us/148868' target='_blank' rel='noopener'>Shared Albums limits</a> page, albums created in iOS 27, macOS 27 or later, or on the web keep photos at full resolution and have no per-album photo limit beyond the owner's iCloud storage (and they count against it), with up to 100 participants. Albums created in iOS 26 or earlier don't use your storage, but they are capped at 5,000 photos and videos, and photos are reduced to 2,048 pixels on the long edge. Older albums can also be published as a <a href='https://support.apple.com/en-us/108314' target='_blank' rel='noopener'>public website</a> anyone can open in a browser.",
+      },
+      {
+        type: "p",
+        html: "What a shared album doesn't do is organize. It is a grid in date or upload order. Fine for a weekend; for three thousand photos it becomes a long scroll that most people abandon after the first screen.",
+      },
+      {
+        type: "h2",
+        text: "When It's a Client Shoot: Use a Client Gallery",
+        id: "client-shoot",
+      },
+      {
+        type: "p",
+        html: "Delivering a session is a different job, and it deserves a tool built for it. Client gallery services such as <a href='https://pixieset.com/client-gallery/' target='_blank' rel='noopener'>Pixieset</a> let clients mark favorites, leave notes on individual images, download the whole gallery or single photos, and buy prints from a store attached to the gallery. Galleries can be protected with passwords, download PINs and watermarks. As of December 2026, <a href='https://pixieset.com/pricing/' target='_blank' rel='noopener'>Pixieset's free plan</a> includes 3 GB of photo storage, and its Basic plan costs $8 a month billed annually, or $10 month to month.",
+      },
+      {
+        type: "callout",
+        variant: "tip",
+        title: "Who should just use a client gallery",
+        html: "If someone paid you for a shoot and needs to pick, approve and download, use Pixieset or a service like it. Nothing in the rest of this article replaces proofing, download control or print sales. A shared map, in particular, is not a client gallery: it has no favorites, no proofing and no download button.",
+      },
+      {
+        type: "h2",
+        text: "When You Want People to Browse a Body of Work",
+        id: "browse-a-body-of-work",
+      },
+      {
+        type: "p",
+        html: "This is the case the search “share my entire photo library” usually hides. The visitor doesn't want files; they want to look. Three approaches work, with different costs.",
+      },
+      {
+        type: "h3",
+        text: "Flickr albums",
+        id: "flickr",
+      },
+      {
+        type: "p",
+        html: "Flickr remains one of the most photographer-friendly places to publish a large archive in public, with albums, groups and a community that actually looks at photographs. According to the <a href='https://www.flickr.com/flickr-pro' target='_blank' rel='noopener'>Flickr Pro</a> page, free accounts are limited to 1,000 uploads, only 50 of which can be private; Pro removes the cap, with unlimited storage and uploads. The organizing is yours: albums are only as clear as the hours you put into building them, and inside each one the visitor scrolls in the order you set.",
+      },
+      {
+        type: "p",
+        html: "<strong>Who should just use Flickr:</strong> photographers who want a public home for their archive inside a photography community, with comments, groups and discovery by strangers. A shared map doesn't have comments or followers, and isn't trying to be a social network. If a community is what you're after, we compare Flickr with Glass, 500px, Pixelfed and others in <a href='/blog/instagram-alternatives-for-photographers/'>Instagram alternatives for photographers</a>.",
+      },
+      {
+        type: "h3",
+        text: "An archive website",
+        id: "archive-site",
+      },
+      {
+        type: "p",
+        html: "Many serious photographers end up building an archive section on their own site: galleries by year, by project, by place. It gives you full control over design and sequencing, and it lives at your own address. The cost is labor. Sorting several thousand photos into galleries that make sense to a stranger is a long project, and every new year of work means more of it. If you already maintain one, keep it.",
+      },
+      {
+        type: "h3",
+        text: "A shared map",
+        id: "shared-map",
+      },
+      {
+        type: "p",
+        html: "The third option skips manual sorting altogether. Photoreka analyzes every photo and places it on a 2D map next to the ones it resembles, so dense regions show what you keep coming back to and the paths between them show your style. You can <a href='/interactive_photo_gallery/'>publish that map</a> as a public link, or <a href='/blog/embed-interactive-photo-gallery-website/'>embed it on your website</a> with a standard iframe. (How the map itself is built is explained on the <a href='/ai_photo_organizer/'>AI photo organizer</a> page.)",
+      },
+      {
+        type: "image",
+        alt: "Close-up of a shared photo map with guides labeling each dense area of photos",
+        caption:
+          "No folders to build: each dense area gathers one kind of photo and carries a guide, so a visitor finds their way through thousands of images.",
+        src: "/atlas/2d_detail.webp",
+      },
+      {
+        type: "p",
+        html: "What visitors can do, with no account and on a phone as well as a computer:",
+      },
+      {
+        type: "list",
+        items: [
+          "Pan and zoom through up to 50,000 photos at once.",
+          "Switch between five readings (General, Narrative, Contextual, Chromatic and Technical) and watch the map rearrange. Nothing is added or dropped; only the neighbors change.",
+          "Follow the guides and the patterns Photoreka found in your catalog, which light up the photos they gather.",
+          "Click any photo to see it larger.",
+        ],
+      },
+      {
+        type: "p",
+        html: "What they can't do: search, filter, or see your EXIF metadata, locations, scores or private collections. No GPS is needed, either; the map is about what the photos show, not where they were taken, so scanned film and old DSLR work without coordinates take part like everything else. We explain why that matters for an old archive in <a href='/blog/map-of-what-not-where/'>Not a Map of Where</a>.",
+      },
+      {
+        type: "p",
+        html: "The limits, plainly. A shared map is a snapshot: photos you add later don't appear until you press <strong>Update with current map</strong>, and the link and embeds stay the same when you do. <strong>Stop sharing</strong> takes it offline at any time; if you publish again later, it may get a different link. There is one shared map per account. Published photos are public and shown large, so anyone with the link can see them, and anything shown on a web page can be saved by a determined visitor. Publish what you're happy to show.",
+      },
+      {
+        type: "p",
+        html: "The map also sits on your public page next to any portfolio you publish with the <a href='/photography_portfolio_builder/'>portfolio builder</a>. That pairing is the point: the portfolio is your 15 to 30 strongest photos in a fixed order; the map is everything around them.",
+      },
+      {
+        type: "h2",
+        text: "Before You Share an Archive: What to Include and What to Leave Out",
+        id: "before-you-share",
+      },
+      {
+        type: "p",
+        html: "Whichever route you choose, “entire archive” should never mean every file on the disk. An archive worth showing has already been through a first cut. Before you publish anything, go through this list:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "<strong>Cut the failures and the near-duplicates.</strong> Missed focus, test frames and twelve versions of the same burst add bulk and nothing else. Keep the frame you'd defend. Our guide on <a href='/blog/how-to-pick-your-best-photos/'>how to pick your best photos</a> covers how to do this at scale, and <a href='/blog/culling-is-not-editing/'>culling is not editing</a> explains why the first cut and the edit are separate steps.",
+          "<strong>Think about the people in the frame.</strong> Strangers in private moments, other people's children, friends who never agreed to be in a public gallery. A family album and a public link are different audiences.",
+          "<strong>Check your contracts.</strong> Client work under an exclusivity clause or an NDA doesn't belong in a public archive, however good it is.",
+          "<strong>Strip location from files you send.</strong> A file shared with GPS in its EXIF can reveal where you live or where a sensitive spot is. A shared map doesn't show locations, but downloads and transfers carry whatever metadata the file has. Our <a href='/blog/how-to-add-gps-location-to-photos/'>geotagging guide</a> explains how to remove it on export.",
+          "<strong>Remove what isn't photography.</strong> Screenshots, scans of documents, receipts and photos of whiteboards end up in every library. They have no place in a body of work.",
+          "<strong>Decide the size you're comfortable with.</strong> If people will download, choose the export size on purpose. If they'll only browse, remember that what's shown large on a public page can be saved.",
+        ],
+      },
+      {
+        type: "p",
+        html: "For a shared map, make these decisions upstream: it publishes the photos you see on your map in Photoreka. If a photo shouldn't be public, take it out of your catalog before you publish, or before you update.",
+      },
+      {
+        type: "h2",
+        text: "A Quick Decision Guide",
+        id: "decision-guide",
+      },
+      {
+        type: "list",
+        items: [
+          "A few hundred finished files someone will keep: a transfer service.",
+          "A trip or an event, with others adding their own photos: a shared album.",
+          "A paid session to proof and deliver: a client gallery such as Pixieset.",
+          "A public archive inside a photography community: Flickr.",
+          "Full control over design and order, and time to curate: your own archive website.",
+          "Thousands of photos someone should explore in a minute, no account, no sorting by hand: a <a href='/interactive_photo_gallery/'>shared map</a>.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Try It on a Real Archive",
+        id: "try-it",
+      },
+      {
+        type: "p",
+        html: "The quickest way to judge whether a map suits your work is to explore one. The <a href='/interactive_photo_gallery/'>interactive photo gallery</a> page has a live map published from Photoreka's demo catalog, exactly as a visitor would see it, with no account needed. Switch to Chromatic and watch the palette sort itself, zoom into a dense area and read its guide, then click a photo. If it fits, sharing your own map is included with every Photoreka account at no extra cost: you only pay for analyzing your photos, and new accounts get 100 photos free.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Share the whole archive",
+        title: "Explore a live shared map",
+        text: "Thousands of photos, five ways to read them and no account to view. See a real one, then publish your own.",
+        buttonLabel: "See the interactive photo gallery",
+        action: "link",
+        href: "/interactive_photo_gallery/",
+      },
+    ],
+  },
+  {
+    slug: "instagram-alternatives-for-photographers",
+    title:
+      "Instagram Alternatives for Photographers Who Want to Show a Body of Work (2026)",
+    seoTitle: "Instagram Alternatives for Photographers (2026)",
+    excerpt:
+      "A feed shows one photo at a time and buries last month's work. Flickr, Glass, Behance, 500px, Pixelfed, Cara, a website of your own and a shared Photoreka map each solve a different part of that problem. What each is good at, what it costs as of December 2026, and who should just use which.",
+    description:
+      "Flickr, Glass, Behance, 500px, Pixelfed, Cara, a website or a shared photo map: where to show a body of work in 2026, with prices and honest limits.",
+    keywords:
+      "instagram alternative for photographers, instagram alternatives for photographers, where to share photography, best photo sharing sites for photographers, where to post photography online, flickr vs glass, glass photo app price, 500px pricing, behance for photographers, pixelfed for photographers, cara app photography, show photography body of work online",
+    category: "Comparisons",
+    tags: [
+      "Comparisons",
+      "Instagram Alternatives",
+      "Photo Sharing",
+      "Interactive Photo Gallery",
+      "2D Atlas",
+    ],
+    coverImage: "/home/hero_atlas_17.jpg",
+    publishedAt: "2026-12-03",
+    readingMinutes: 9,
+    author: { name: "Photoreka Team", role: "Product" },
+    toc: true,
+    content: [
+      {
+        type: "p",
+        html: "Instagram was never built to show a body of work. The feed shows one photo at a time, in an order the app chooses, and last month's post is already hard to find. If your frame isn't the shape the grid wants, you crop it or <a href='/blog/white-border-instagram-photos/'>pad it with a white border</a>. For a photographer with years of work behind them, that is a poor shop window.",
+      },
+      {
+        type: "p",
+        html: "So the question keeps coming back: <strong>where else should I share my photography?</strong> The honest answer depends on what you want from the place: an audience, a community that talks about photographs, a showcase for clients, or a way to show everything you've made. Below are eight options and what each does well, with prices checked on each service's own pages or App Store listing in early December 2026. One disclosure: we make Photoreka, whose shared map is the last option on the list. It is not a social network, and we say exactly where it fits.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "The short answer",
+        html: "For community and feedback, <strong>Flickr</strong> (groups and albums, free up to 1,000 uploads) and <strong>Glass</strong> (no ads, chronological feed, $39.99 a year) are the strongest photography-first choices. <strong>Behance</strong> is the showcase if art directors and agencies look for you there. <strong>500px</strong> adds licensing, <strong>Pixelfed</strong> is the open, ad-free fediverse option, and <strong>Cara</strong> suits photographers who want a community that keeps AI-generated images out. A <strong>website of your own</strong> is still the one place you fully control. A <strong>shared Photoreka map</strong> does something different: it publishes your whole archive, up to 50,000 photos, as one page you can explore or embed. It has no followers, feed or comments, so pair it with one of the communities above.",
+      },
+      {
+        type: "h2",
+        text: "What a Body of Work Needs From a Platform",
+        id: "what-a-body-of-work-needs",
+      },
+      {
+        type: "p",
+        html: "For a photographer who wants to show a body of work, four questions matter more than feature lists:",
+      },
+      {
+        type: "list",
+        items: [
+          "Does it show the photo as you made it? Forced crops, heavy compression and a fixed aspect ratio change a frame.",
+          "Can people see more than the latest post? Albums, series, projects or the whole archive.",
+          "Who sees it? A built-in audience that might discover you, or only the people you send the link to.",
+          "What does it cost, and what happens to your work if you stop paying?",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Eight Places to Show Your Photography",
+        id: "eight-places",
+      },
+      {
+        type: "h3",
+        text: "Flickr",
+        id: "flickr",
+      },
+      {
+        type: "p",
+        html: "Flickr is one of the longest-running photography communities, and its strengths are the ones a feed lacks: albums, groups built around subjects and gear, and a long memory. Free accounts are limited to 1,000 uploads, only 50 of which can be private, according to <a href='https://www.flickr.com/flickr-pro' target='_blank' rel='noopener'>Flickr's Pro page</a>. Pro removes those caps and adds ad-free browsing, advanced stats and display options up to 6K. Flickr's upgrade page offers monthly, annual and two-year plans. Third-party listings disagree on the amount, so check the price there before you buy.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> community through groups, and a long-term home for albums. <strong>Less good at:</strong> a modern presentation, and anything past 1,000 uploads without paying.",
+      },
+      {
+        type: "h3",
+        text: "Glass",
+        id: "glass",
+      },
+      {
+        type: "p",
+        html: "Glass is a photography community designed as the opposite of a ranked feed. Your <a href='https://glass.photo/help/your-feed' target='_blank' rel='noopener'>home feed</a> shows only the people you follow, strictly chronological, and Glass doesn't rank work by popularity. Memberships fund it, which is how it stays free of advertising, behavioral profiling and sponsored posts. As of December 2026, <a href='https://glass.photo/help/membership-and-billing' target='_blank' rel='noopener'>Standard costs $6.99 a month or $39.99 a year</a>, and Patron costs $129.99 a year. A free Viewer account can browse and follow up to three members, but posting and Series require a paid plan. Glass runs on iPhone, iPad, Android, Windows and the web.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> calm, attentive viewing by other photographers. <strong>Less good at:</strong> reach beyond that audience, and showing hundreds of photos at once. It is still a stream of posts, which you can group into Series.",
+      },
+      {
+        type: "h3",
+        text: "Behance",
+        id: "behance",
+      },
+      {
+        type: "p",
+        html: "Behance is Adobe's portfolio network. It is organized around projects rather than single posts, which suits a series or a commissioned job laid out as a case study. An account is free. <a href='https://help.behance.net/hc/en-us/articles/23707936129947-Behance-Pro-FAQ' target='_blank' rel='noopener'>Behance Pro</a> starts at $9.99 a month with an annual commitment, and the price varies by country. It removes Behance's platform fees on freelance projects, asset sales and subscriptions, and adds a monthly credit to boost a project. Behance says Pro doesn't change how projects rank in search or feeds.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> being found by the art directors and agencies who already browse it. <strong>Less good at:</strong> a photography-only conversation. Photographers share the space with every other creative field.",
+      },
+      {
+        type: "h3",
+        text: "500px",
+        id: "500px",
+      },
+      {
+        type: "p",
+        html: "500px combines a photo community with licensing: its <a href='https://apps.apple.com/app/id471965292' target='_blank' rel='noopener'>App Store listing</a> describes high-resolution display and licensing through Getty Images. The free Basic account allows <a href='https://support.500px.com/hc/en-us/articles/217175518-What-is-the-upload-limit-for-Basic-accounts' target='_blank' rel='noopener'>60 uploads a month</a>, up to 30 at a time, and a photo you delete still counts toward the limit. In the App Store, as of December 2026, Plus costs $3.99 a month or $39.99 a year and Pro costs $7.99 a month or $79.99 a year. First-time subscribers get a 30-day free trial.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> polished presentation and a route to licensing. <strong>Less good at:</strong> showing a large archive on the free tier.",
+      },
+      {
+        type: "h3",
+        text: "Pixelfed",
+        id: "pixelfed",
+      },
+      {
+        type: "p",
+        html: "Pixelfed is open-source photo sharing for the fediverse, the network of independent servers that Mastodon also belongs to. The <a href='https://github.com/pixelfed/pixelfed' target='_blank' rel='noopener'>project</a> describes it as photo sharing where your work finds its audience “without algorithmic barriers”, and the software is licensed under the AGPL. You join a server (an instance) run by someone else, or host your own, so the rules, the cost and the long-term future of your account depend on the server you choose.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> no ranking, and no single company in charge. <strong>Less good at:</strong> audience. It is smaller and more scattered than on the big platforms, and choosing a server takes some reading.",
+      },
+      {
+        type: "h3",
+        text: "Cara",
+        id: "cara",
+      },
+      {
+        type: "p",
+        html: "Cara is still running in December 2026, and it's worth being precise about what it is: “a social networking and portfolio platform for artists, by artists”, in the words of its <a href='https://apps.apple.com/app/id6450934458' target='_blank' rel='noopener'>App Store listing</a>. It was built for visual artists in general rather than photographers in particular. It uses an AI image detector to screen AI-generated images out of portfolios and runs a job board with listings from AAA and award-winning studios. Joining is free; the App Store lists optional supporter purchases from $5 to $50.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> a feed and a portfolio in one, in a community that keeps AI imagery out. <strong>Less good at:</strong> photography-specific conversation. Photographers are guests in a space built for artists of every kind.",
+      },
+      {
+        type: "h3",
+        text: "A Portfolio Website of Your Own",
+        id: "portfolio-website",
+      },
+      {
+        type: "p",
+        html: "Your own website is the one place no ranking or policy change can take from you. As one reference point, Squarespace's Basic plan was <a href='https://www.squarespace.com/pricing' target='_blank' rel='noopener'>€12 a month billed annually, or €17 month to month</a>, when we checked its pricing page in euros, with a 14-day free trial. If you plan to embed anything from another service, check the plan first: on Squarespace, iframes need Core or above, and our guide to <a href='/blog/embed-interactive-photo-gallery-website/'>embedding an interactive gallery</a> lists the requirement on each builder. The subscription is rarely the real cost. The edit is: a portfolio works when it shows 15 to 30 strong photos in a deliberate order. Photoreka's <a href='/photography_portfolio_builder/'>portfolio builder</a> helps with the selection and the sequence, and our guides on <a href='/blog/how-to-pick-your-best-photos/'>picking your best photos</a> and <a href='/blog/how-to-sequence-photos/'>sequencing</a> cover the rest.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> control, your own domain, a tight edit. <strong>Less good at:</strong> audience. Nobody arrives unless you send them.",
+      },
+      {
+        type: "h3",
+        text: "A Shared Photoreka Map",
+        id: "photoreka-shared-map",
+      },
+      {
+        type: "p",
+        html: "This one is not a social network and doesn't try to be. Photoreka is an AI photo curation app, and one of the things it does is lay out your catalog as a 2D map where every photo sits next to the ones it resembles (we explain why in <a href='/blog/catalog-3d-universe-not-a-grid/'>Your Catalog Is a Universe, Not a Grid</a>). You can now publish that map as an <a href='/interactive_photo_gallery/'>interactive photo gallery</a>: a public page at an address like app.photoreka.com/yourname/photo-map, and an embed code, a standard iframe, for your own site.",
+      },
+      {
+        type: "p",
+        html: "Where a feed hands visitors one photo at a time, the map hands them the whole body of work at once. They need no account and can explore on a phone, switch between five readings of the same photos (General, Narrative, Contextual, Chromatic and Technical) and open any photo larger. It holds up to 50,000 photos, the ones on your own map when you publish, and it changes only when you press Update with current map: there's no posting schedule to keep up. Your EXIF metadata, locations, scores and private collections stay in your account.",
+      },
+      {
+        type: "p",
+        html: "Sharing is included with every Photoreka account at no extra cost, one map per account. You pay only for analyzing photos, as for everything else in Photoreka: there's no subscription, 500 photos cost €9.90, and new accounts get 100 photos free.",
+      },
+      {
+        type: "p",
+        html: "<strong>Good at:</strong> showing the range of an entire archive in a minute, on its own page or inside your website. <strong>Less good at:</strong> everything a community does. There are no followers, no feed, no likes and no comments, so nobody discovers your map unless you share the link.",
+      },
+      {
+        type: "image",
+        alt: "Close-up of a shared photo map with guides labeling each area of a photographer's archive",
+        caption:
+          "A shared map: every photo next to the ones it resembles, with guides naming each region.",
+        src: "/atlas/2d_detail.webp",
+      },
+      {
+        type: "h2",
+        text: "Who Should Just Use What",
+        id: "who-should-just-use-what",
+      },
+      {
+        type: "p",
+        html: "No single option covers everything, and several of these don't need anything added. Most photographers end up with two places: one with people in it, and one they control.",
+      },
+      {
+        type: "list",
+        items: [
+          "Just use Flickr if you want groups, discussion and a long-lived home for albums, and 1,000 uploads or a Pro plan covers what you want to show.",
+          "Just use Glass if what you miss is attention: a chronological feed of photographers you chose, for $39.99 a year.",
+          "Just use Behance if the people who hire you already browse it and your work reads best as projects.",
+          "Just use 500px if licensing your photos is part of the plan.",
+          "Just use Pixelfed if independence from any single company matters more to you than reach.",
+          "Just use Cara if you share your work with other visual artists and want a community that screens out AI-generated images.",
+          "Just build a website if what you need is one address for clients, with a tight edit and your own domain.",
+          "Add a Photoreka map if none of these shows the whole of your work, and you want one link, or one embedded gallery, that does.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "What the Shared Map Won't Do",
+        id: "what-the-map-wont-do",
+      },
+      {
+        type: "p",
+        html: "Since we make it, the limits deserve their own section. A shared map is not a client gallery: there is no proofing, no favorites and no download button, so to deliver a shoot, use a client gallery service (we cover when that's the right tool in <a href='/blog/how-to-share-your-entire-photo-archive/'>how to share your entire photo archive</a>). Published photos are public and shown large. Anyone with the link can see them, and a determined visitor can save anything shown on a web page, so publish only what you're happy to show. Stop sharing takes the map offline at any time, embeds included; publish again later and it may get a different link. And it complements a community rather than replacing one: the map shows what your work is, but it won't bring people to it.",
+      },
+      {
+        type: "h2",
+        text: "A Setup That Works",
+        id: "a-setup-that-works",
+      },
+      {
+        type: "p",
+        html: "A combination that covers most needs has three parts. Post selected work where photographers gather, on Glass, Flickr or Pixelfed, for feedback and discovery. Keep a portfolio of 15 to 30 photos on your site for clients. Then put the map beside it for the editor, mentor or friend who asks what else you shoot. On Photoreka, published portfolios and the map already sit together on your public page.",
+      },
+      {
+        type: "p",
+        html: "Before you decide, open the live map on the <a href='/interactive_photo_gallery/'>interactive photo gallery page</a>. It's published from Photoreka's demo catalog and needs no account. Switch to the Narrative reading, which gathers photos by what's happening in them, zoom into one area and click a photo, then ask yourself whether your own archive would say more this way than a grid of nine squares does.",
+      },
+      {
+        type: "cta",
+        eyebrow: "No account needed",
+        title: "Explore a live shared map",
+        text: "A real map published from Photoreka's demo catalog: switch between five readings, follow the guides and open any photo.",
+        buttonLabel: "Explore the live map",
+        action: "link",
+        href: "/interactive_photo_gallery/",
+      },
+    ],
+  },
+  {
+    slug: "photo-map-by-visual-similarity",
+    title: "Photo Maps by Visual Similarity: Kiano, PhotoMapAI and Photoreka",
+    seoTitle: "Visual Similarity Photo Maps: Kiano, PhotoMapAI, Photoreka",
+    excerpt:
+      "A few tools lay out a whole photo library on one plane, each picture next to the ones it resembles. How those maps are made, in plain words, and how Kiano, PhotoMapAI and Photoreka compare on platform, privacy, sharing, size and price.",
+    description:
+      "How photo maps that group pictures by visual similarity are made, and how Kiano, PhotoMapAI and Photoreka compare on platform, privacy, sharing and price.",
+    keywords:
+      "visual similarity photo map, group photos by similarity, organize photos by similarity, sort photos by visual similarity, semantic photo map, photo similarity map, kiano app, kiano photos mac, photomapai, photomap ai, umap photos, clip photo clustering, photo clustering software, interactive photo map, share photo map",
+    category: "Comparisons",
+    tags: [
+      "Comparisons",
+      "Kiano",
+      "PhotoMapAI",
+      "2D Atlas",
+      "Interactive Photo Gallery",
+    ],
+    coverImage: "/home/hero_atlas_6.jpg",
+    publishedAt: "2026-12-03",
+    readingMinutes: 9,
+    author: { name: "Photoreka Team", role: "Product" },
+    toc: true,
+    content: [
+      {
+        type: "p",
+        html: "Most photo tools sort by date or by folder. A small family of tools does something else: it lays out every photo on a single plane so that pictures that look alike sit together. Beaches drift toward beaches, night streets toward night streets. This article compares three that are built for photo libraries: <strong>Kiano</strong>, a free app for Mac and iPhone from a university research group; <strong>PhotoMapAI</strong>, an open-source program you run on your own computer; and <strong>Photoreka</strong>, ours, which runs in the browser and lets you publish the map as a link.",
+      },
+      {
+        type: "p",
+        html: "One of the three is ours, so we've stuck to what each project says on its own pages, checked in December 2026.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "The short answer",
+        html: "<strong>Kiano</strong> is the simplest way in: free, on-device, for the photos in your Apple Photos library on a Mac, iPhone or iPad. <strong>PhotoMapAI</strong> is free and open source, runs locally on Windows, macOS or Linux, works on any folder, and can be put online if you're willing to run and secure a web server. <strong>Photoreka</strong> analyzes photos in the cloud, maps up to 50,000 of them in five different readings, and publishes the map as a link or an embed that visitors open without an account. A map just for you: Kiano or PhotoMapAI. A map other people can open: Photoreka.",
+      },
+      {
+        type: "h2",
+        text: "How a Similarity Map Is Made",
+        id: "how-a-similarity-map-is-made",
+      },
+      {
+        type: "p",
+        html: "Every one of these tools does two things. First, a vision model looks at each photo and records what it sees as a long list of numbers, called an <strong>embedding</strong>. It isn't a caption. It's closer to a fingerprint of the image, with subject, composition, light and palette folded into hundreds of values. Two photos with similar fingerprints are, as far as the model can tell, similar photos.",
+      },
+      {
+        type: "p",
+        html: "Second, those fingerprints have far too many dimensions to look at, so a <strong>projection</strong> flattens them onto a plane while trying to keep neighbors together. The most common method today is UMAP; older projects often used t-SNE. Some tools go one step further and snap the result to a tidy grid. Each choice produces a different-looking map:",
+      },
+      {
+        type: "list",
+        items: [
+          "<strong>A scatter</strong> (UMAP or t-SNE) keeps the empty space. Dense islands show what you photograph most, and the dark gaps between them are real: kinds of pictures you rarely take. PhotoMapAI and Photoreka work this way (Photoreka can also align the photos to a loose grid, but keeps the gaps).",
+          "<strong>A sorted grid</strong> packs the photos into rows and columns, so the library reads as one continuous mosaic that blends from one kind of image into the next. Kiano works this way, using a sorting algorithm its authors published, FLAS (Fast Linear Assignment Sorting).",
+        ],
+      },
+      {
+        type: "p",
+        html: "Two caveats apply to all of them. The axes mean nothing; only distance counts. And flattening always loses something, so two photos far apart may still share something the map couldn't show. Read a similarity map as a strong hint about the shape of your work, not as a measurement.",
+      },
+      {
+        type: "p",
+        html: "One more distinction: in most apps, 'photo map' means GPS pins on a world map. Similarity maps ignore location, so photos without coordinates are mapped like any other; we argue why that matters for an old archive in <a href='/blog/map-of-what-not-where/'>Not a Map of Where</a>. For the geographic kind, see our guide to <a href='/blog/how-to-add-gps-location-to-photos/'>adding GPS to photos already taken</a>.",
+      },
+      {
+        type: "image",
+        alt: "A photo catalog laid out as a 2D map, with bright clusters of similar photos separated by dark empty space",
+        caption:
+          "A scatter-style similarity map in Photoreka: dense islands where the work concentrates, dark space where it doesn't.",
+        src: "/atlas/2d_detail.webp",
+      },
+      {
+        type: "h2",
+        text: "Where the Idea Comes From",
+        id: "where-the-idea-comes-from",
+      },
+      {
+        type: "p",
+        html: "Maps of images arranged by resemblance are also a familiar form in data art and research. Moritz Stefaner's <a href='https://truth-and-beauty.net/projects/multiplicity' target='_blank' rel='noopener'>Multiplicity</a> (2018) laid out 25,000 social media photos of Paris with neural-network features and t-SNE for an exhibition at Fondation EDF. In the data world, <a href='https://docs.nomic.ai/atlas/capabilities/image-datasets' target='_blank' rel='noopener'>Nomic Atlas</a> builds the same kind of map for image datasets uploaded through its Python SDK: a tool for developers and data teams, not for a photographer with a Lightroom catalog. The three tools below are built for photo libraries.",
+      },
+      {
+        type: "h2",
+        text: "Kiano: Private, Free, for Apple Photos",
+        id: "kiano",
+      },
+      {
+        type: "p",
+        html: "<a href='https://visual-computing.com/project/kiano/' target='_blank' rel='noopener'>Kiano</a> comes from the Visual Computing Group at HTW Berlin, a German university, and is credited to Klaus Jung and Kai Uwe Barthel. It shows your whole Apple Photos library as one visually sorted image map that you zoom and pan, plus similarity search, slideshows, favorites and albums, working on the same library Photos uses, local or in iCloud.",
+      },
+      {
+        type: "p",
+        html: "Privacy is its strong point: the project page says analysis runs on your device and no images or derived information are sent to a server. On the <a href='https://apps.apple.com/us/app/kiano-all-photos-at-once/id1413833786' target='_blank' rel='noopener'>App Store</a> it's free with no in-app purchases listed, and it runs on iPhone and iPad (iOS 13 or later), on the Mac (macOS 10.15 or later) and, according to the listing, on Apple Vision Pro.",
+      },
+      {
+        type: "p",
+        html: "The limits follow from the same choices. Kiano reads the Apple Photos library, not arbitrary folders (the group points to its sister app, PicArrange, for those), and there's no Windows or Android version. Neither its project page nor its App Store listing describes a way to publish the map for others. As of December 2026 the latest App Store version is 2.2.1, from August 2023.",
+      },
+      {
+        type: "h2",
+        text: "PhotoMapAI: Open Source, on Your Own Machine",
+        id: "photomapai",
+      },
+      {
+        type: "p",
+        html: "<a href='https://lstein.github.io/PhotoMapAI/' target='_blank' rel='noopener'>PhotoMapAI</a> is an open-source project under the MIT license, maintained by GitHub user lstein. It installs on macOS, Windows or Linux (or through pip, uv or Docker), runs as a small web server you open in your browser, and indexes any folders you add as albums. In the project's words: 'All images are local to your computer; nothing goes out to the internet.'",
+      },
+      {
+        type: "p",
+        html: "Its <a href='https://lstein.github.io/PhotoMapAI/user-guide/semantic-map' target='_blank' rel='noopener'>semantic map</a> is a textbook version of the method above: CLIP embeddings projected with UMAP, then grouped into colored clusters with DBSCAN, a density-based clustering algorithm, with a Cluster Strength setting to make clusters larger or smaller. Click a dot to open the photo, or a cluster to list its photos; text and image search and slideshows sit around the map. The project is active: <a href='https://github.com/lstein/PhotoMapAI/releases/tag/v1.3.2' target='_blank' rel='noopener'>version 1.3.2</a> came out on October 22, 2026.",
+      },
+      {
+        type: "p",
+        html: "It asks the most of your computer. The docs estimate about two hours to index roughly 50,000 images with an NVIDIA GPU and 'overnight' on a CPU alone, with Apple Silicon Macs somewhere in between. They state no hard limit on library size; the default clustering setting is tuned for 'a few tens of thousands of photographs'.",
+      },
+      {
+        type: "p",
+        html: "Sharing is possible, with some work. By default the server only accepts connections from your own machine. The <a href='https://lstein.github.io/PhotoMapAI/user-guide/configuration' target='_blank' rel='noopener'>configuration guide</a> explains how to listen on the network, add HTTPS with a certificate or a reverse proxy (which is also where you would add password protection), and lock the app to one or more albums so visitors can't manage albums or touch files. The project keeps a <a href='https://photomap.4crabs.org' target='_blank' rel='noopener'>public demo</a> online, so it works, but you'll be running and securing a web server to do it. Or save the map as a PNG snapshot.",
+      },
+      {
+        type: "h2",
+        text: "Photoreka: Five Readings and a Map You Can Publish",
+        id: "photoreka",
+      },
+      {
+        type: "p",
+        html: "Photoreka is a web app for curating a body of work of up to 50,000 photos, from local folders, Google Photos, Google Drive, Dropbox or Lightroom Classic. Analysis runs in the cloud on reduced copies; your originals stay where they are. The 2D map, the Atlas, is one view of that analysis (more in <a href='/blog/catalog-3d-universe-not-a-grid/'>Your Catalog Is a Universe, Not a Grid</a> and on the <a href='/ai_photo_organizer/'>AI photo organizer</a> page).",
+      },
+      {
+        type: "p",
+        html: "Two things set it apart. First, the same photos can be read five ways. Photoreka builds a separate layout for each reading, and when you switch, the whole map rearranges:",
+      },
+      {
+        type: "list",
+        items: [
+          "<strong>General</strong>: the overall look, with subject, composition and style together.",
+          "<strong>Narrative</strong>: what's happening inside the frame.",
+          "<strong>Contextual</strong>: the scene and its setting.",
+          "<strong>Chromatic</strong>: the palette of each photo.",
+          "<strong>Technical</strong>: light, depth of field, framing and technique.",
+        ],
+      },
+      {
+        type: "p",
+        html: "Guides label each dense area with its most characteristic tag or a sample photo. Second, the map is made to be shared. From the Atlas you press Share, choose the username your public page lives under (the first time only), and get a link plus an embed code, a standard iframe (our <a href='/blog/embed-interactive-photo-gallery-website/'>embed guide</a> walks through Squarespace, WordPress, Wix and Webflow). Visitors open it with no account, on a computer or a phone, and get the same five readings and guides you see, but not search, filters, EXIF metadata, locations, scores or private collections. The <a href='/interactive_photo_gallery/'>interactive photo gallery</a> page has the details and a live map from our demo catalog.",
+      },
+      {
+        type: "p",
+        html: "A published map is a snapshot: the photos, their positions in each reading and your view settings at the moment you publish. New photos don't appear until you press Update with current map; the link and embeds stay the same. Stop sharing takes it offline. Each account has one shared map, holding the same photos you see on your own map when you publish, up to 50,000, at no extra cost.",
+      },
+      {
+        type: "h2",
+        text: "Side by Side",
+        id: "side-by-side",
+      },
+      {
+        type: "p",
+        html: "Platform, where analysis runs, sharing, size and price (as of December 2026):",
+      },
+      {
+        type: "list",
+        items: [
+          "<strong>Kiano:</strong> iPhone, iPad, Mac and Apple Vision Pro, reading the Apple Photos library. Fully on-device. No way to publish the map is described. No library limit stated. Free.",
+          "<strong>PhotoMapAI:</strong> Windows, macOS and Linux (or Docker), reading any folders you add. Fully local, with speed set by your GPU. Shareable if you run and secure your own server, or as a PNG snapshot. No hard limit; defaults tuned for a few tens of thousands of photos. Free and open source (MIT).",
+          "<strong>Photoreka:</strong> any modern browser, with photos from local folders, Google Photos, Google Drive, Dropbox or Lightroom Classic. Cloud analysis from reduced copies. A public link and an iframe embed, no account needed to view. Up to 50,000 photos. You pay once per batch analyzed, from €9.90 for 500, with 100 photos free for new accounts; sharing is included.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Who Should Just Use Kiano or PhotoMapAI",
+        id: "who-should-just-use",
+      },
+      {
+        type: "h3",
+        text: "Who should just use Kiano",
+        id: "who-should-just-use-kiano",
+      },
+      {
+        type: "p",
+        html: "If your photos live in Apple Photos, you want to see them by resemblance for yourself, and you'd rather nothing leave your device, install Kiano. It's free, has nothing to configure, and works on your phone. You won't get multiple readings or a published map, and for private browsing you may not need them.",
+      },
+      {
+        type: "h3",
+        text: "Who should just use PhotoMapAI",
+        id: "who-should-just-use-photomapai",
+      },
+      {
+        type: "p",
+        html: "If you're comfortable installing software, have a decent GPU or some patience, keep your photos in folders, and care more about keeping everything local and open source than about convenience, use PhotoMapAI. It's free, actively developed, and the most transparent of the three about how its map is made.",
+      },
+      {
+        type: "h3",
+        text: "When Photoreka makes sense",
+        id: "when-photoreka-makes-sense",
+      },
+      {
+        type: "p",
+        html: "Choose Photoreka if the point is to show the map to someone else: a client, an editor, a mentor, friends, or the visitors to your website. Or if you want more than one way to read the same archive, along with the curation tools around it, such as artistic scoring, search and the <a href='/photography_portfolio_builder/'>portfolio builder</a>. The trade-offs are cloud analysis and paying for the photos you analyze.",
+      },
+      {
+        type: "h2",
+        text: "Limits Worth Knowing",
+        id: "limits-worth-knowing",
+      },
+      {
+        type: "list",
+        items: [
+          "A similarity map shows resemblance, not quality: what you photograph most, not which frames are best.",
+          "A Photoreka shared map is not a client gallery: there's no proofing, favorites or download button. To deliver a shoot, a client gallery service is the better tool.",
+          "Published photos are public and shown large. Anyone with the link can see them, and a determined visitor can save anything shown on a web page, with any of these tools. Publish what you're happy to show.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Something to Try Today",
+        id: "something-to-try",
+      },
+      {
+        type: "p",
+        html: "The quickest way to understand a similarity map is to explore one. Open the live map on the <a href='/interactive_photo_gallery/'>interactive photo gallery</a> page, switch from General to Chromatic and watch the same photos regroup by palette, then zoom into a dense area and read its guide. It needs no account. On a Mac or iPhone, open your own library in Kiano too: a sorted grid and a scatter show the same idea very differently.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Interactive photo gallery",
+        title: "Explore a real shared photo map",
+        text: "A map published from Photoreka's demo catalog, open in your browser with no account. Switch readings, zoom into a cluster and click any photo.",
+        buttonLabel: "Explore the live map",
+        action: "link",
+        href: "/interactive_photo_gallery/",
+      },
+    ],
+  },
+  {
+    slug: "map-of-what-not-where",
+    title:
+      "Not a Map of Where: Why Old Photo Archives Need Maps of Content, Not GPS",
+    seoTitle: "Photo Map Without GPS: Map Old Photos by What They Show",
+    excerpt:
+      "Search for “map my photos” and you get pins on a globe. That works for a phone full of trips, and fails an archive full of film scans and cameras that never knew where they were. On why a photographer's archive needs a map of what the photos show, and how it sits alongside the map of where.",
+    description:
+      "GPS photo maps skip scans, old cameras and every photo without coordinates. Why an archive needs a map of what photos show, and how both maps work together.",
+    keywords:
+      "photo map without gps, map my photos, organize old photos without location, visual photo map, photo map by content, organize scanned photos, photos without gps, ai photo map, photos with no location data",
+    category: "Curation Philosophy",
+    tags: [
+      "Interactive Photo Gallery",
+      "2D Atlas",
+      "Photo Organization",
+      "Geotagging",
+    ],
+    coverImage: "/home/hero_atlas_18.jpg",
+    publishedAt: "2026-12-03",
+    readingMinutes: 9,
+    author: { name: "Photoreka Team", role: "Product" },
+    toc: true,
+    content: [
+      {
+        type: "p",
+        html: "Type “map my photos” into a search engine and almost every answer is the same kind of map: a world map with pins. Apple Photos has one, Google Photos has one, and a whole category of apps exists to put your camera roll on a globe. For a phone full of holidays, that is a lovely thing. For a photographer's archive, it is a map with most of the country missing.",
+      },
+      {
+        type: "p",
+        html: "This essay is about the other map: one that places photos by what they show instead of where they were taken. It needs no GPS, it includes every scan and every frame from a camera that never knew where it was, and it answers the question photographers actually ask of their work. It is not a replacement for the first map, and we will be specific about when the pins are the better tool.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "The short answer",
+        html: "A GPS map answers “where was I?” and can only show photos that carry coordinates, or that a service manages to estimate. Old archives are full of photos that don't: film scans, older cameras, DSLRs without a phone link, inherited collections. A map of content places every photo next to the ones it resembles, so nothing is left out, and it answers a different question: “what do I photograph?” Photoreka builds that map from your photos and lets you <a href='/interactive_photo_gallery/'>share it with a link or an embed</a>. It also keeps a private world map, with AI to fill in missing locations. Use both.",
+      },
+      {
+        type: "h2",
+        text: "What a GPS Photo Map Actually Shows",
+        id: "what-a-gps-map-shows",
+      },
+      {
+        type: "p",
+        html: "Every location-based photo map works on the same principle: a photo goes where its coordinates say. Apple's guide to <a href='https://support.apple.com/guide/photos/pht4c00b8ddc/mac' target='_blank' rel='noopener'>finding photos by location on the Mac</a> puts the condition plainly: Photos can show your pictures on a map if your camera has GPS capability, as iPhone does, or you've added GPS information to them. Open Map in the sidebar and you can zoom in, switch to satellite view or see the photos grouped by place. Third-party apps such as <a href='https://apps.apple.com/us/app/id6744530587' target='_blank' rel='noopener'>MapPic</a> add a timeline to the same idea, with each photo placed by the location saved in it.",
+      },
+      {
+        type: "p",
+        html: "Google Photos goes one step further. According to its <a href='https://support.google.com/photos/answer/6153599?hl=en' target='_blank' rel='noopener'>help page on photo locations</a>, a photo may have a location because your camera saved it, and Google Photos also estimates locations from information such as landmarks and the locations of your other photos. That fills some gaps: a frame with a recognizable cathedral can find its city even if the camera never recorded one. You can turn the estimates off, and an estimated location isn't shared when you share the photo.",
+      },
+      {
+        type: "p",
+        html: "These maps are good at what they do. For memories organized around travel, pins on a globe are the most natural index there is.",
+      },
+      {
+        type: "h2",
+        text: "Who Gets Left Off the Map",
+        id: "who-gets-left-off",
+      },
+      {
+        type: "p",
+        html: "The trouble starts when you point a location map at an archive rather than a camera roll. A pin needs coordinates, and a large part of any serious photographer's work never had them:",
+      },
+      {
+        type: "list",
+        items: [
+          "<strong>Film.</strong> Every negative and slide you scanned is a file carrying the date of the scan and no place at all.",
+          "<strong>Older and dedicated cameras.</strong> A DSLR or mirrorless body without a GPS unit or a phone link records when a photo was taken, not where.",
+          "<strong>Inherited collections.</strong> A parent's prints, a studio's back catalog, a box of contact sheets someone digitized for you.",
+          "<strong>Files that lost their location</strong> along the way, after an export with location removed or a trip through software that didn't keep it.",
+          "<strong>Frames with nothing to estimate from.</strong> A portrait in a kitchen, a detail of peeling paint, a figure in fog. Landmark-based estimates need a landmark.",
+        ],
+      },
+      {
+        type: "p",
+        html: "Put an archive like that on a location map and what you see is not your work. It is the subset of your work that happened to be shot on a phone, or near something famous. The film years, often the part a photographer most wants to revisit, are simply absent. The map doesn't warn you; it just shows fewer pins.",
+      },
+      {
+        type: "h2",
+        text: "Where Is Rarely the Question",
+        id: "where-is-rarely-the-question",
+      },
+      {
+        type: "p",
+        html: "There is a deeper mismatch. Even with perfect coordinates on every frame, “where” is seldom what a photographer asks of an archive. The questions that come up while editing a book, preparing a show or trying to understand your own style sound different: <em>which photos do I have of people waiting? Where are all my blue evenings? How much of my street work is really about shadows? What did I photograph before I started photographing people?</em>",
+      },
+      {
+        type: "p",
+        html: "A location map can't answer those, because place and content barely line up. Two photos taken from the same corner can have nothing in common: a portrait of a stranger and a study of the sky above her. Two photos taken eight thousand kilometers and fifteen years apart can be, to anyone who looks, the same photograph: the same raking light, the same lone figure, the same patience. On a world map they sit on different continents. In your work they belong on the same wall.",
+      },
+      {
+        type: "quote",
+        text: "A map of where tells you where you have been. A map of what tells you what you keep looking at.",
+      },
+      {
+        type: "h2",
+        text: "A Map of Content Instead",
+        id: "a-map-of-content",
+      },
+      {
+        type: "p",
+        html: "A map of content starts from the pixels. Each photo is analyzed and described as an embedding, a set of numbers that captures what it shows and how it looks, and those descriptions are projected onto a plane so that similar photos land close together (the method, and the tools that use it, are in <a href='/blog/photo-map-by-visual-similarity/'>Photo Maps by Visual Similarity</a>). The result is a landscape of your own archive: dense regions where you keep returning to the same kind of image, sparse ones you have barely explored. We wrote about why that view matters, and why a grid can't give it to you, in <a href='/blog/catalog-3d-universe-not-a-grid/'>Your Catalog Is a Universe, Not a Grid</a>. The <a href='/ai_photo_organizer/'>AI photo organizer</a> page explains how Photoreka builds it.",
+      },
+      {
+        type: "p",
+        html: "For an old archive, the practical consequence is simple: <strong>every photo gets a place.</strong> A scan from 1987 needs no coordinates to sit next to the photos it resembles, because its position comes from what is in the frame. The film years stop being a blank and start forming regions of their own, or, more interestingly, turn out to belong right next to work you did last spring.",
+      },
+      {
+        type: "image",
+        alt: "Close-up of a 2D photo map where photos with similar subjects and light are gathered into areas",
+        caption:
+          "Part of a 2D Atlas: each area gathers photos that look alike, wherever and whenever they were taken.",
+        src: "/atlas/2d_detail.webp",
+      },
+      {
+        type: "h3",
+        text: "Five Readings, One of Them Almost About Place",
+        id: "five-readings",
+      },
+      {
+        type: "p",
+        html: "Photoreka's 2D Atlas can arrange the same photos in five ways, and switching between them rearranges the whole map: <strong>General</strong> (the overall look: subject, composition and style together), <strong>Narrative</strong> (the story inside the frame), <strong>Contextual</strong> (the scene and its setting), <strong>Chromatic</strong> (the palette) and <strong>Technical</strong> (light, depth of field, framing and technique).",
+      },
+      {
+        type: "p",
+        html: "Contextual is the reading that comes closest to a sense of place, and the difference is instructive. It groups markets with markets, coastlines with coastlines and interiors with interiors, wherever they were shot. That is often what a photographer means by “place” anyway: not a coordinate, but a kind of world.",
+      },
+      {
+        type: "h2",
+        text: "Two Maps, Not a Choice",
+        id: "two-maps-not-a-choice",
+      },
+      {
+        type: "p",
+        html: "None of this makes GPS maps wrong. They answer a real question, and Photoreka has one too: a private world map inside the app that plots every photo with coordinates. For photos without them, <a href='/ai_geo_inference/'>AI Geo-Inference</a> reads the place from the image itself (architecture, signage, vegetation, the shape of the landscape) and adds it to that map, usually at city or district level. A free forecast tells you how many photos are likely to be placed before you spend any credits, photos it can't place are marked unknown, and any AI-placed pin can be corrected by hand.",
+      },
+      {
+        type: "p",
+        html: "If you want the coordinates written into your own files instead, <a href='/ai_geo_recovery/'>Geo Recovery</a> does it in the browser with no account, for €0.012 per photo (VAT included) with a €2.40 minimum per batch. Our guide to <a href='/blog/how-to-add-gps-location-to-photos/'>adding GPS location to photos already taken</a> compares it with matching a GPS track and placing photos on a map by hand.",
+      },
+      {
+        type: "p",
+        html: "Be realistic about the limits. Visual geolocation works best on outdoor photos with context; portraits, interiors, studio work and abstracts usually can't be placed. And even a fully recovered world map still answers “where”. So the two maps divide the work: the world map for trips, captions and finding the photos from that town; the map of content for everything a body of work is made of.",
+      },
+      {
+        type: "h3",
+        text: "Who Should Just Use a GPS Map",
+        id: "who-should-just-use-a-gps-map",
+      },
+      {
+        type: "list",
+        items: [
+          "If your photos live on a phone and are mostly travel and family, the map in Apple Photos or Google Photos is already there and costs nothing extra.",
+          "If you want to relive a trip place by place and day by day, a location map with a timeline is the right shape for it.",
+          "If you need coordinates inside your files for a client, a stock agency or a geographic project, you need geotagging, not a map of content.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Sharing a Map of What",
+        id: "sharing-a-map-of-what",
+      },
+      {
+        type: "p",
+        html: "A map of content is also a better thing to show people. A location map of your archive mostly tells a visitor where you have traveled; a map of what you photograph tells them what your work is. That is why Photoreka lets you publish the 2D Atlas as an <a href='/interactive_photo_gallery/'>interactive photo gallery</a>.",
+      },
+      {
+        type: "p",
+        html: "You publish it from the 2D Atlas on a computer and get a link, at an address like app.photoreka.com/yourname/photo-map, plus an embed code for your own site (the steps for each website builder are in <a href='/blog/embed-interactive-photo-gallery-website/'>how to embed an interactive photo gallery</a>). Visitors need no account and can explore on a phone: they switch between the five readings, follow the guides, light up the patterns found in your catalog and open any photo larger. A shared map holds the photos on your map when you publish, up to 50,000, and is included with every account at no extra cost: you only pay for analyzing photos, and new accounts get 100 photos free.",
+      },
+      {
+        type: "p",
+        html: "The shared map doesn't show location. Visitors can't see your photos' EXIF metadata, GPS locations, scores or private collections, and they can't search or filter. Your world map stays private in the app. The shared map is about what you saw, not where you stood.",
+      },
+      {
+        type: "callout",
+        variant: "warning",
+        title: "What a shared map is not",
+        html: "It is a snapshot: new photos don't appear until you press Update with current map, and Stop sharing takes it offline. There is one shared map per account, and it isn't a client gallery: no proofing, favorites or download button. The photos you publish are public and shown large, so publish what you're happy to show; our guide to <a href='/blog/how-to-share-your-entire-photo-archive/'>sharing a whole photo archive</a> has a checklist of what to leave out first.",
+      },
+      {
+        type: "p",
+        html: "A published map also sits on your public page next to any portfolio you made with the <a href='/photography_portfolio_builder/'>portfolio builder</a>: your 15 to 30 best photos in a fixed order there, everything around them on the map.",
+      },
+      {
+        type: "h2",
+        text: "Something to Try",
+        id: "something-to-try",
+      },
+      {
+        type: "p",
+        html: "First, open the live map on the <a href='/interactive_photo_gallery/'>interactive photo gallery page</a>; it was published from Photoreka's demo catalog and needs no account. Switch to Contextual and see how settings gather regardless of where they were shot; then switch to Chromatic and watch the same photos sort themselves by color.",
+      },
+      {
+        type: "p",
+        html: "Second, if you have a folder of scans or old camera files that never appear on any map, bring 100 of them into a free account and look at where they land in the Atlas. Note which ones end up beside photos from a completely different decade. That is the part of your archive a world map was never going to show you.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Interactive photo gallery",
+        title: "Explore a map of what, not where",
+        text: "Open a live shared map from Photoreka's demo catalog: no account, no GPS, five ways to read the same photos.",
+        buttonLabel: "Explore a live map",
+        action: "link",
+        href: "/interactive_photo_gallery/",
+      },
+    ],
+  },
+  {
     slug: "ask-photos-vs-photoreka-chatlab",
     title: "Ask Photos vs Photoreka ChatLab: Chat With Your Photo Library",
     excerpt:
