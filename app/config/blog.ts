@@ -15,6 +15,7 @@ export type BlogBlock =
   | { type: "h2"; text: string; id: string }
   | { type: "h3"; text: string; id: string }
   | { type: "quote"; text: string; cite?: string }
+  // Each list item is HTML, like a paragraph's `html`.
   | { type: "list"; ordered?: boolean; items: string[] }
   | {
       type: "image";
