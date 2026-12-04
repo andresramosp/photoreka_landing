@@ -222,12 +222,22 @@ const descriptionParts = f?.prizes ? [...keyParts, `Prizes: ${f.prizes}.`] : key
 const factsDescription = f
   ? `${fullName}: ${descriptionParts.join(" ")} Checked on the official site${c.checkedAt ? ` on ${formatCheckedAt(c.checkedAt)}` : ""}.`
   : `${c.name}: the dates of the next edition are not confirmed yet. Get an email when entries open.`;
+// Once the deadline has passed, searchers are looking for the next edition: a title
+// that still sells the closed one ("2026: Deadline…") gets no clicks.
+const isClosed = contestStatus(c, today.value) === "closed";
+const closedLead = isClosed
+  ? `Entries for ${fullName} closed on ${formatContestDate(f.deadline)}. Get an email when the next edition opens.`
+  : "";
 const description = c.description
-  ? [c.description.summary, ...keyParts].join(" ")
-  : factsDescription;
+  ? [c.description.summary, ...(isClosed ? [closedLead] : keyParts)].join(" ")
+  : isClosed
+    ? [closedLead, contestFeeLabel(f) && `Last entry fee: ${contestFeeLabel(f)}.`].filter(Boolean).join(" ")
+    : factsDescription;
 
 useSEO(undefined, {
-  title: `${fullName}: Deadline, Entry Fee & Prizes | Photoreka`,
+  title: isClosed
+    ? `${c.name}: Next Edition, Entry Fee & Prizes | Photoreka`
+    : `${fullName}: Deadline, Entry Fee & Prizes | Photoreka`,
   description: description.length > 300 ? `${description.slice(0, 297)}…` : description,
   keywords: `${c.name}, ${c.name} deadline, ${c.name} entry fee, ${c.name} how to enter, ${genreLabel.value} photo contest, photo contests`,
   ogImage: c.imageUrl || "/picks/og-picks.jpg",

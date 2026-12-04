@@ -2278,11 +2278,11 @@ export const blogPosts: BlogPost[] = [
     slug: "best-ai-culling-software",
     title:
       "Best AI Culling Software in 2026: Aftershoot, Narrative Select, FilterPixel, Imagen and Photoreka Compared",
-    seoTitle: "Best AI Culling Software 2026: Aftershoot vs Narrative Select",
+    seoTitle: "Best AI Culling Software in 2026: 5 Apps Compared, Pros & Cons",
     excerpt:
       "AI culling has turned an evening of rejecting frames into a coffee break. An honest look at Aftershoot, Narrative Select, FilterPixel and Imagen — what each does best, where each stops — and where Photoreka fits, which is not where you might expect.",
     description:
-      "Aftershoot vs Narrative Select vs FilterPixel vs Imagen in 2026: blink and focus detection, duplicates, local or cloud, Lightroom and pricing, compared.",
+      "Which AI culling software fits your work? Aftershoot, Narrative Select, FilterPixel, Imagen and Photoreka compared: blink and focus detection, local or cloud, price.",
     keywords:
       "ai culling, ai culling software, best ai photo culling software, ai photo culling, best photo culling software 2026, aftershoot alternative, narrative select alternative, filterpixel alternative, imagen culling alternative, aftershoot vs narrative select, photo culling app, wedding photo culling software, ai photo selection, choose best photos ai, photo ranker",
     category: "Comparisons",
@@ -2501,10 +2501,11 @@ export const blogPosts: BlogPost[] = [
     slug: "aftershoot-pricing-alternatives",
     title:
       "Aftershoot Pricing in 2026: What Each Plan Costs, and the Alternatives Worth a Look",
+    seoTitle: "Aftershoot Pricing 2026: Plans From $10/mo, and Is It Worth It?",
     excerpt:
       "Aftershoot replaced its old tiers with modular plans in 2026, and half the reviews online still quote the wrong numbers. What each plan costs today, what that works out to per shoot, when it's clearly worth it — and which alternatives make sense when it isn't.",
     description:
-      "Aftershoot pricing in 2026 explained: Select, Edit, Retouch and Complete plans, monthly vs yearly cost, free trial and fine print, plus the real cost per shoot. Compared with Narrative Select, FilterPixel, Imagen, Lightroom Classic Assisted Culling and pay-per-photo alternatives.",
+      "Aftershoot costs $10 a month for Select (billed yearly) up to $45 for Complete. Every 2026 plan, the free trial, the real cost per shoot and cheaper alternatives.",
     keywords:
       "aftershoot pricing, aftershoot price, aftershoot cost, aftershoot plans, aftershoot review, is aftershoot worth it, aftershoot free trial, aftershoot alternative, aftershoot alternatives, aftershoot vs narrative select, aftershoot vs imagen, aftershoot vs filterpixel, aftershoot select price, ai culling software price, photo culling software without subscription",
     category: "Comparisons",
@@ -2923,7 +2924,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        html: "What it adds is <strong>finding and judging</strong>. <a href='/ai_photo_search/'>Search</a> works against the image itself, in three modes (Broad, Adaptive and Precise) with no query length limit. Every photo is <a href='/photo_scoring/'>scored</a> from 1 to 10 on eight artistic criteria — aesthetic quality, composition, storytelling, originality and more — kept separate, so you can rank the same catalog differently for a gallery submission than for a client pitch. You also get automatic tags, near-duplicate detection, a 2D/3D map that groups the whole library by visual similarity, and a world map that uses AI to estimate where photos without GPS were taken.",
+        html: "What it adds is <strong>finding and judging</strong>. Its <a href='/ai_photo_search/'>AI image finder</a> works against the image itself, in three modes (Broad, Adaptive and Precise) with no query length limit. Every photo is <a href='/photo_scoring/'>scored</a> from 1 to 10 on eight artistic criteria — aesthetic quality, composition, storytelling, originality and more — kept separate, so you can rank the same catalog differently for a gallery submission than for a client pitch. You also get automatic tags, near-duplicate detection, a 2D/3D map that groups the whole library by visual similarity, and a world map that uses AI to estimate where photos without GPS were taken.",
       },
       {
         type: "p",
@@ -3081,7 +3082,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        html: "Both plugins search by visual content without needing keywords first. Excire combines prompt search with similarity search and people search, all inside the Lightroom interface. Photoreka's <a href='/ai_photo_search/'>search</a> adds the three explicit modes described above, accepts descriptions of any length, and lets you use any photo as a query to find visually similar ones. The difference shows most with specific, multi-part memories — 'two people on a bench, one looking away, late light' — where Precise mode checks each condition instead of returning whatever is closest.",
+        html: "Both plugins search by visual content without needing keywords first. Excire combines prompt search with similarity search and people search, all inside the Lightroom interface. Photoreka's <a href='/ai_photo_search/'>AI photo search</a> adds the three explicit modes described above, accepts descriptions of any length, and lets you use any photo as a query to find visually similar ones. The difference shows most with specific, multi-part memories — 'two people on a bench, one looking away, late light' — where Precise mode checks each condition instead of returning whatever is closest.",
       },
       {
         type: "p",
@@ -3251,7 +3252,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        html: "PhotoPrism's search is a well-built filter language over indexed text and metadata: labels, captions, titles, keywords, people, colors, cameras, countries, dates, with AND/NOT operators. It's precise and fast within its vocabulary. Photoreka's <a href='/ai_photo_search/'>search</a> works against the image itself, in three explicit modes: <strong>Broad</strong> (pure embedding similarity, for moods and styles), <strong>Adaptive</strong> (expands cultural references like 'Blade Runner-inspired' into their implicit visual vocabulary), and <strong>Precise</strong> (a logical inference layer that <em>verifies</em> each result against your conditions — 'exactly three people, one looking away' means exactly that). There's no query length limit, so a long, specific description isn't silently truncated.",
+        html: "PhotoPrism's search is a well-built filter language over indexed text and metadata: labels, captions, titles, keywords, people, colors, cameras, countries, dates, with AND/NOT operators. It's precise and fast within its vocabulary. Photoreka's <a href='/ai_photo_search/'>AI image search</a> works against the image itself, in three explicit modes: <strong>Broad</strong> (pure embedding similarity, for moods and styles), <strong>Adaptive</strong> (expands cultural references like 'Blade Runner-inspired' into their implicit visual vocabulary), and <strong>Precise</strong> (a logical inference layer that <em>verifies</em> each result against your conditions — 'exactly three people, one looking away' means exactly that). There's no query length limit, so a long, specific description isn't silently truncated.",
       },
       {
         type: "p",
@@ -3403,7 +3404,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        html: "digiKam offers keyword search, a powerful advanced-search builder, similarity search, and, from version 9.2, local-LLM natural language search — all of it ultimately resolved against database fields. Photoreka's <a href='/ai_photo_search/'>search</a> runs against the image itself, in three explicit modes: <strong>Broad</strong> (pure embedding similarity, for moods and styles), <strong>Adaptive</strong> (expands cultural references like 'Blade Runner-inspired' into their implicit visual vocabulary), and <strong>Precise</strong> (a logical inference layer that <em>verifies</em> each result against your conditions — 'exactly three people, one looking away' means exactly that). There's no query length limit, so a long, specific description isn't silently truncated.",
+        html: "digiKam offers keyword search, a powerful advanced-search builder, similarity search, and, from version 9.2, local-LLM natural language search — all of it ultimately resolved against database fields. Photoreka's <a href='/ai_photo_search/'>AI photo search</a> runs against the image itself, in three explicit modes: <strong>Broad</strong> (pure embedding similarity, for moods and styles), <strong>Adaptive</strong> (expands cultural references like 'Blade Runner-inspired' into their implicit visual vocabulary), and <strong>Precise</strong> (a logical inference layer that <em>verifies</em> each result against your conditions — 'exactly three people, one looking away' means exactly that). There's no query length limit, so a long, specific description isn't silently truncated.",
       },
       {
         type: "p",
@@ -4343,11 +4344,11 @@ export const blogPosts: BlogPost[] = [
     slug: "how-to-add-gps-location-to-photos",
     title:
       "How to Add GPS Location to Photos Already Taken (Even Without a GPS Camera)",
-    seoTitle: "How to Geotag Photos Already Taken (Add GPS Location)",
+    seoTitle: "How to Geotag Photos Already Taken: 4 Ways, Even Without GPS",
     excerpt:
       "Your camera never recorded where you were, and now your archive is a map with no pins. Four ways to geotag photos after the fact — a GPS track, a map and your memory, a visual search, or AI that reads the place from the picture — and how to choose between them.",
     description:
-      "How to geotag photos already taken: match a GPX track in Lightroom or exiftool, pin photos on a map by hand, or let AI find the place when you have no track.",
+      "Add GPS location to old photos in 4 ways: a GPX track in Lightroom or exiftool, pins on a map, a visual search, or AI that recognizes the place. No GPS camera needed.",
     keywords:
       "how to add gps location to photos, add gps to photos already taken, how to geotag photos already taken, geotag photos without gps, add location to old photos, add gps data to photos, add gps coordinates to photos in bulk, geotag photos lightroom classic, lightroom tracklog gpx, exiftool geotag gpx, geotag scanned slides, add location to scanned photos, geotag dslr photos without gps, ai photo geolocation, bulk exif gps editor",
     category: "Photography Tips",

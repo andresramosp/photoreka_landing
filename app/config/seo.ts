@@ -507,9 +507,9 @@ export const seoConfig = {
     },
 
     photo_chat: {
-      title: "Photo Chat: Ask AI About Your Photos and Library | Photoreka",
+      title: "Ask AI About Your Pictures: Photo Chat for Your Library | Photoreka",
       description:
-        "Ask AI about your photos: get an honest portfolio review, see how your style has evolved or build a sequence. A photo chat that reads your whole library.",
+        "Ask AI about one picture or your whole library: an honest portfolio review, how your style has evolved, a sequence to show. A photo chat that sees your photos.",
       keywords:
         "chatgpt for my photos, chat with my photo library, chat with your photos, ask photos alternative, AI photo assistant, find my best photos, organize photos with AI, AI photo critique, photo portfolio critique AI, AI photography feedback, AI photo curation, ask AI about my photos, photo library AI chat, conversational photo search, photo catalog AI assistant, photography improvement tracker AI, discover photo patterns AI, AI photo curator, AI assistant for photographers",
       ogImage: "/home/dashboard.jpg",
