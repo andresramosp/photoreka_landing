@@ -87,6 +87,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://www.photoreka.com/interactive_photo_gallery/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://www.photoreka.com/ai_photo_picks/</loc>
         <lastmod>2026-11-07</lastmod>
         <changefreq>weekly</changefreq>
@@ -115,6 +121,36 @@
         <loc>https://www.photoreka.com/blog/</loc>
         <lastmod>2026-11-11</lastmod>
         <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.photoreka.com/blog/embed-interactive-photo-gallery-website/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.photoreka.com/blog/how-to-share-your-entire-photo-archive/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.photoreka.com/blog/instagram-alternatives-for-photographers/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.photoreka.com/blog/photo-map-by-visual-similarity/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.photoreka.com/blog/map-of-what-not-where/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>

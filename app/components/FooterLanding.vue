@@ -66,6 +66,9 @@
           <NuxtLink to="/photography_portfolio_builder" class="footer-link"
             >Portfolio Builder</NuxtLink
           >
+          <NuxtLink to="/interactive_photo_gallery" class="footer-link"
+            >Interactive Photo Gallery</NuxtLink
+          >
           <NuxtLink to="/ai_photo_organizer/#reports" class="footer-link"
             >Style Analysis Reports</NuxtLink
           >

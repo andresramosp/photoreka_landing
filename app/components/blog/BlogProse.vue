@@ -17,10 +17,10 @@
       </blockquote>
 
       <ul v-else-if="block.type === 'list' && !block.ordered">
-        <li v-for="(item, j) in block.items" :key="j">{{ item }}</li>
+        <li v-for="(item, j) in block.items" :key="j" v-html="item" />
       </ul>
       <ol v-else-if="block.type === 'list' && block.ordered">
-        <li v-for="(item, j) in block.items" :key="j">{{ item }}</li>
+        <li v-for="(item, j) in block.items" :key="j" v-html="item" />
       </ol>
 
       <figure v-else-if="block.type === 'image'" class="blog-prose__figure">

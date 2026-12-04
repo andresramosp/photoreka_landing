@@ -15,6 +15,7 @@ import {
 } from "../utils/critiqueShowcase";
 import { COMMERCIAL_FAQS } from "../utils/commercialFaqs";
 import { IMAGE_LIBRARY_FAQS } from "../utils/imageLibraryFaqs";
+import { PHOTO_MAP_FAQS } from "../utils/photoMapShowcase";
 
 export interface SEOPage {
   title: string;
@@ -1150,6 +1151,55 @@ export const seoConfig = {
             "@type": "Question",
             name: faq.q,
             acceptedAnswer: { "@type": "Answer", text: faq.a },
+          })),
+        },
+      ],
+    },
+
+    // The shared 2D Atlas. Not "photo map": that SERP means photos pinned by
+    // GPS. Research: Marketing/seo/2026-12-03-mapa-compartible.md.
+    interactive_photo_gallery: {
+      title: "Interactive Photo Gallery You Can Share & Embed | Photoreka",
+      description:
+        "Turn your whole photo archive into an interactive map organized by what's in each image. Share a link or embed it on your website. No GPS, no manual sorting.",
+      keywords:
+        "interactive photo gallery, interactive photo gallery for photographers, embed photo gallery on website, embed interactive photo gallery, photo gallery embed code, share photo archive, share entire photo archive, share all my photos, share photography portfolio link, photography archive online, show body of work online, instagram alternative for photographers, visual photo map, photo map by similarity, photos organized by visual similarity, explore photo collection, shareable photo map",
+      ogImage: "/atlas/2d.png",
+      ogType: "website",
+      twitterCard: "summary_large_image",
+      jsonLd: [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          name: "Photoreka shared photo map",
+          alternateName: "Interactive photo gallery",
+          description:
+            "Publish a photo archive as an interactive map where every photo sits next to the ones it resembles. Visitors explore it without an account, switch between five readings and open any photo. Share it as a link or embed it on a website.",
+          applicationCategory: "PhotographyApplication",
+          operatingSystem: "Web",
+          url: "https://www.photoreka.com/interactive_photo_gallery/",
+          creator: {
+            "@type": "Organization",
+            name: "Photoreka",
+            url: "https://www.photoreka.com",
+          },
+          featureList: [
+            "Whole photo archive as one interactive map",
+            "Five readings: General, Narrative, Contextual, Chromatic, Technical",
+            "Guides and patterns that label each area of the map",
+            "Shareable link, no account needed to view",
+            "Embed code for any website",
+            "Snapshot that updates only when the owner decides",
+            "No GPS data needed",
+          ],
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: PHOTO_MAP_FAQS.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: { "@type": "Answer", text: faq.answer },
           })),
         },
       ],

@@ -151,6 +151,13 @@
                     >
                       {{ view.demoLabel }}
                     </LxButton>
+                    <NuxtLink
+                      v-if="view.learnMore"
+                      :to="view.learnMore.to"
+                      class="lx-link org-view__more"
+                    >
+                      {{ view.learnMore.label }}
+                    </NuxtLink>
                   </div>
                 </div>
                 <ul class="lx-list org-view__points">
@@ -487,9 +494,14 @@ const views = [
       "Switch between contextual, narrative, visual-accent and overall-style views",
       "Select photos in space to start a sequence, a portfolio or an exhibition",
       "Runs in the browser with WebGL: no install, no special hardware",
+      "Publish your 2D map as an interactive gallery: a link to share or a code to embed",
     ],
     demoLabel: "Open the Atlas demo",
     demoPath: "/demo/atlas",
+    learnMore: {
+      to: "/interactive_photo_gallery/",
+      label: "Share your map as an interactive gallery",
+    },
   },
   {
     key: "tag-map",
@@ -726,6 +738,11 @@ onBeforeUnmount(() => {
 .org-view__copy {
   display: grid;
   gap: 1.25rem;
+}
+
+/* Beside the demo button, or under it when the column is narrow. */
+.org-view__more {
+  margin-left: 1.25rem;
 }
 
 .org-view__text {
