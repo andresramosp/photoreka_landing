@@ -69,6 +69,12 @@ const faqs = [
       "Yes. The commercial profile swaps two of the 8 criteria for subject clarity—how cleanly the main subject reads—and commercial intent—how usable a frame is for a brand, catalog, or campaign. Commercial photographers use it to search an archive from a client brief, rank their selects by what's actually sellable, and assemble a client-ready selection, across product, fashion, architecture, lifestyle, and wedding work. A separate commercial demo runs on its own catalog.",
   },
   {
+    question: "Can I use Photoreka for illustrations or drawings?",
+    answer:
+      "No. Photoreka's analysis is built for photographs, so drawings and illustrations aren't supported. For those there's <a href='https://www.pictoreka.com/' class='lx-inline-link'>Pictoreka</a>, our sister app for illustrators, comic artists and concept artists. It reads your own pieces and the references you collect, finds any of them by description, and ranks your work for the market you're after. Like Photoreka, it never generates images.",
+    hasHtml: true,
+  },
+  {
     question: "Is Photoreka a storage platform?",
     answer:
       "Photoreka is an AI photo curation and organization tool, not a storage service. It focuses on helping you understand, search, score, and curate your photo library. It works alongside your existing storage—Lightroom Classic, Google Photos, Dropbox, or local files. For details about how we handle your images, see our Terms and Image Policy.",

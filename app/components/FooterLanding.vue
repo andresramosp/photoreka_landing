@@ -87,6 +87,13 @@
           <h4 class="footer-title">COMPANY</h4>
           <NuxtLink to="/blog" class="footer-link">Blog</NuxtLink>
           <a
+            href="https://www.pictoreka.com/"
+            target="_blank"
+            rel="noopener"
+            class="footer-link"
+            >Pictoreka, for illustrators</a
+          >
+          <a
             href="https://www.instagram.com/photoreka_curation_lab/"
             target="_blank"
             rel="noopener noreferrer"

@@ -66,6 +66,88 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "introducing-pictoreka-for-illustrators",
+    title: "Introducing Pictoreka: Photoreka's Sister App for Illustrators",
+    seoTitle: "Introducing Pictoreka, an AI Organizer for Illustrators",
+    excerpt:
+      "Photoreka reads photographs. Pictoreka reads drawings: an AI organizer for illustrators, comic artists and concept artists that keeps your own work and your references apart, and never generates images.",
+    description:
+      "Pictoreka is Photoreka's sister app for illustrators, comic and concept artists: find any piece by description, rank your work by market, keep references apart.",
+    keywords:
+      "Pictoreka, AI organizer for illustrators, illustration organizer, organize art references, reference library for artists, AI app for illustrators, comic artist portfolio, concept art reference library",
+    category: "Inside Photoreka",
+    tags: ["Pictoreka", "Illustration", "Reference Library", "Announcement"],
+    coverImage: "/blog/pictoreka_search.webp",
+    publishedAt: "2026-12-05",
+    readingMinutes: 4,
+    author: { name: "Photoreka Team", role: "Product" },
+    content: [
+      {
+        type: "p",
+        html: "Photoreka is built for photographs, and only photographs: its analysis reads light, framing and the moment a picture was taken, and our terms leave drawings and illustrations out. Illustrators have the same problem photographers do, an archive that has outgrown its folders, so we built a separate app for them: <a href='https://www.pictoreka.com/'>Pictoreka</a>, an AI organizer for illustrators, comic artists and concept artists.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "The short answer",
+        html: "Pictoreka does for an illustrator's archive what Photoreka does for a photographer's: it reads every piece, so you can find it by describing it, rank your own work and see your archive as a whole. It's a separate app with its own account, built on the same principles: it never generates images and never trains AI on your work. New accounts are opening soon; you can <a href='https://www.pictoreka.com/?waitlist=1'>join the waitlist</a>.",
+      },
+      {
+        type: "h2",
+        text: "Why a Separate App",
+        id: "why-a-separate-app",
+      },
+      {
+        type: "p",
+        html: "An illustration isn't judged like a photograph. A picture book spread has to leave room for text, a comic page has to read in order, a cover has to work at thumbnail size, and a sketch is a different object from a final. Illustrators also live with two archives at once: the work they made and the references they collect, which no tool should ever rank together. Bolting that onto a photo app would have made both worse, so Pictoreka has its own analysis, its own criteria and its own library.",
+      },
+      {
+        type: "h2",
+        text: "What Pictoreka Does",
+        id: "what-pictoreka-does",
+      },
+      {
+        type: "list",
+        items: [
+          "<strong>Your work and your references, kept apart.</strong> Both are analyzed and searchable, but rankings, reports and portfolios only measure your own work. A reference can carry the artist's credit and the link to where you found it (<a href='https://www.pictoreka.com/reference-library/'>reference library</a>).",
+          "<strong>Search by description.</strong> Type what you remember, such as 'an old man sharing a bench with a crow', in Broad, Adaptive or Precise mode, across your work, your references or both (<a href='https://www.pictoreka.com/illustration-search/'>illustration search</a>).",
+          "<strong>Scores for illustration.</strong> Craft, Composition, Aesthetics and Originality, plus Story, Concept, Humor and Readability where they apply, read through six market lenses: General, Picture book, Editorial, Covers, Comic and Concept art (<a href='https://www.pictoreka.com/illustration-scoring/'>illustration scoring</a>).",
+          "<strong>Characters and lettering.</strong> Recurring characters are grouped across pieces, and visible text is transcribed, so you can find every page where a character appears (<a href='https://www.pictoreka.com/characters-and-texts/'>characters and texts</a>).",
+          "<strong>A map of the archive.</strong> Pieces placed next to the ones they resemble, by story, context, color or technique, which you can share as a link or embed (<a href='https://www.pictoreka.com/interactive-illustration-gallery/'>interactive illustration gallery</a>).",
+          "<strong>Moodboards, portfolios and a chat.</strong> Build a board from a theme with your own pieces and references, assemble a portfolio and publish it, or ask the chat about your library (<a href='https://www.pictoreka.com/illustration-moodboard/'>moodboards</a>, <a href='https://www.pictoreka.com/illustration-portfolio-builder/'>portfolio builder</a>).",
+        ],
+      },
+      {
+        type: "image",
+        alt: "A pencil illustration of an old man eating bread on a park bench with a crow beside him, next to Pictoreka's Scores panel under the Picture book lens: 7.6 out of 10, 64th of 136 finished interior illustrations, with Craft, Composition, Aesthetics and Originality, and Story, Concept, Humor and Readability as bonus criteria",
+        caption: "One piece scored under the Picture book lens, with its place among the artist's finished interior illustrations",
+        src: "/blog/pictoreka_scores.webp",
+      },
+      {
+        type: "h2",
+        text: "What It Shares With Photoreka",
+        id: "what-it-shares",
+      },
+      {
+        type: "p",
+        html: "The principles are the same. Pictoreka reads images so it can organize and curate them; it doesn't generate, alter or transform them, and it never trains AI models on yours. Only a reduced copy of each image is uploaded, your originals stay where they are, and nothing becomes public unless you publish it. The tools will feel familiar if you use Photoreka: natural-language search, a similarity map, scores you can rank by, and a portfolio builder.",
+      },
+      {
+        type: "p",
+        html: "What it doesn't share is the account or the library. Photographers stay on Photoreka; illustrators, comic artists and concept artists get an app made for their work. If you do both, keep your photographs here and your drawings there.",
+      },
+      {
+        type: "cta",
+        eyebrow: "For illustrators, comic and concept artists",
+        title: "See Pictoreka on a real illustration archive",
+        text: "See what it does for illustrators, comic and concept artists, and join the waitlist for early access.",
+        buttonLabel: "Visit Pictoreka",
+        action: "link",
+        href: "https://www.pictoreka.com/",
+      },
+    ],
+  },
+  {
     slug: "embed-interactive-photo-gallery-website",
     title:
       "How to Embed an Interactive Photo Gallery on Your Website (Squarespace, WordPress, Wix, Webflow)",
@@ -2959,6 +3041,12 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         html: "Plenty of photographers end up with two: one tool that <em>keeps</em> the archive and one that helps them <em>judge</em> it. That isn't indecision — those really are different jobs, done at different moments: the keeper holds everything you shot, the judge works on what you decided to keep. The tools that try to do both usually do one of them better.",
+      },
+      {
+        type: "callout",
+        variant: "tip",
+        title: "Organizing drawings, not photos?",
+        html: "Every tool on this list is built around photographs. If your archive is illustration, comics or concept art, look at <a href='https://www.pictoreka.com/'>Pictoreka</a>, our sister app: it keeps your own work and the references you collect apart, finds any piece by description and ranks your work for picture books, editorial, covers, comics or concept art.",
       },
       {
         type: "cta",

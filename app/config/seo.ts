@@ -103,6 +103,14 @@ export const seoConfig = {
               "@type": "ImageObject",
               url: "https://www.photoreka.com/logos/marca/vertical-claim-light.png",
             },
+            // Sister app for illustrators (separate site and account).
+            subOrganization: {
+              "@type": "Organization",
+              name: "Pictoreka",
+              url: "https://www.pictoreka.com",
+              description:
+                "Photoreka's sister app: AI organization and curation for illustrators, comic artists and concept artists.",
+            },
           },
           featureList: [
             "AI-powered photo curation and organization",
@@ -179,6 +187,14 @@ export const seoConfig = {
               acceptedAnswer: {
                 "@type": "Answer",
                 text: "Yes. The commercial profile swaps two of the 8 criteria for subject clarity—how cleanly the main subject reads—and commercial intent—how usable a frame is for a brand, catalog, or campaign. Commercial photographers use it to search an archive from a client brief, rank their selects by what's actually sellable, and assemble a client-ready selection, across product, fashion, architecture, lifestyle, and wedding work. A separate commercial demo runs on its own catalog.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "Can I use Photoreka for illustrations or drawings?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "No. Photoreka's analysis is built for photographs, so drawings and illustrations aren't supported. For those there's Pictoreka (https://www.pictoreka.com/), our sister app for illustrators, comic artists and concept artists. It reads your own pieces and the references you collect, finds any of them by description, and ranks your work for the market you're after. Like Photoreka, it never generates images.",
               },
             },
             {
