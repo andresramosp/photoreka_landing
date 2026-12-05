@@ -27,7 +27,12 @@
     </ContestSectionHead>
 
     <!-- One row only: the rest of the list is a scroll (or an arrow) away. -->
-    <div ref="track" class="pc-carousel__track" @scroll.passive="update">
+    <div
+      ref="track"
+      class="pc-carousel__track"
+      :class="{ 'has-prev': canPrev, 'has-next': canNext }"
+      @scroll.passive="update"
+    >
       <slot />
     </div>
   </div>
@@ -81,13 +86,32 @@ watch(() => props.size, () => nextTick(update));
 
 <style scoped>
 .pc-carousel {
+  /* cqw below is this box's width: the container's content width. */
+  container-type: inline-size;
   --pc-carousel-gap: clamp(14px, 1.6vw, 22px);
-  /* Room for the card shadow (--lx-shadow-md reaches ~30px sideways and
-     ~60px down on hover) and the hover lift, which a scroll box would clip. */
+  /* The track runs past the container: room for the card shadow
+     (--lx-shadow-md reaches ~30px sideways and ~60px down on hover) and, on
+     wide screens, for the next card to show under the fade. Sideways it takes
+     the page margin up to 96px, less ~half a scrollbar, which 100vw counts. */
   --pc-bleed-top: 12px;
-  --pc-bleed-side: 30px;
+  --pc-bleed-side: clamp(0px, calc(50vw - 50cqw - 10px), 96px);
   --pc-bleed-bottom: 64px;
   --pc-carousel-per-view: 3;
+  /* The edge fade: past the shadow room and into the card cut by the edge. */
+  --pc-fade: calc(var(--pc-bleed-side) + 56px);
+}
+
+/* Registered so the fades ease in and out instead of switching. */
+@property --pc-fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --pc-fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
 }
 
 .pc-carousel__track {
@@ -106,6 +130,35 @@ watch(() => props.size, () => nextTick(update));
   padding: var(--pc-bleed-top) var(--pc-bleed-side) var(--pc-bleed-bottom);
   margin: calc(var(--pc-bleed-top) * -1) calc(var(--pc-bleed-side) * -1)
     calc(var(--pc-bleed-bottom) * -1);
+  /* A side fades only while there is more to scroll towards it; its outer
+     fifth is fully clear, so a card cut by the edge shows no hard line. */
+  --pc-fade-start: 0px;
+  --pc-fade-end: 0px;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent calc(var(--pc-fade-start) * 0.2),
+    #000 var(--pc-fade-start),
+    #000 calc(100% - var(--pc-fade-end)),
+    transparent calc(100% - var(--pc-fade-end) * 0.2)
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent calc(var(--pc-fade-start) * 0.2),
+    #000 var(--pc-fade-start),
+    #000 calc(100% - var(--pc-fade-end)),
+    transparent calc(100% - var(--pc-fade-end) * 0.2)
+  );
+  transition:
+    --pc-fade-start 0.35s ease,
+    --pc-fade-end 0.35s ease;
+}
+
+.pc-carousel__track.has-prev {
+  --pc-fade-start: var(--pc-fade);
+}
+
+.pc-carousel__track.has-next {
+  --pc-fade-end: var(--pc-fade);
 }
 
 .pc-carousel__track::-webkit-scrollbar {
@@ -178,9 +231,10 @@ watch(() => props.size, () => nextTick(update));
 
 /* Phones: one card and the edge of the next, so the row reads as swipeable. */
 @media (max-width: 640px) {
-  /* No wider than the container's side padding, or the page scrolls sideways. */
   .pc-carousel {
-    --pc-bleed-side: 18px;
+    /* Phones have no scrollbar: the whole gutter is free. */
+    --pc-bleed-side: clamp(0px, calc(50vw - 50cqw), 24px);
+    --pc-fade: calc(var(--pc-bleed-side) + 36px);
   }
 
   .pc-carousel .pc-carousel__track {
