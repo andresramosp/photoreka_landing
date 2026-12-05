@@ -33,35 +33,30 @@
     <!-- ── Featured ────────────────────────────────────────────────── -->
     <section v-if="featured.length" id="featured" class="pcl-block">
       <div class="lx-container">
-        <ContestSectionHead title="Featured photo contests" />
-        <div class="pcl-grid pcl-grid--featured" :class="gridClass(visibleFeatured.length)">
+        <ContestCarousel title="Featured photo contests" :size="featured.length">
           <ContestPhotoCard
-            v-for="contest in visibleFeatured"
+            v-for="contest in featured"
             :key="contest.slug"
             :contest="contest"
             :today="today"
             source="featured"
           />
-        </div>
-        <p
-          v-if="featured.length > FEATURED_CAP && !showAllFeatured"
-          class="pcl-more"
-        >
-          <LxButton variant="ghost" icon="down" @click="showAllFeatured = true">
-            Show {{ featured.length - FEATURED_CAP }} more
-          </LxButton>
-        </p>
+        </ContestCarousel>
       </div>
     </section>
 
     <!-- ── Closing soon ────────────────────────────────────────────── -->
     <section v-if="closingSoon.length" id="closing-soon" class="pcl-block">
       <div class="lx-container">
-        <ContestSectionHead title="Photo contests closing soon" :count="closingSoon.length">
-          Deadlines in the next {{ CLOSING_SOON_DAYS }} days. Confirm the exact
-          cut-off time on the official site.
-        </ContestSectionHead>
-        <div class="pcl-grid" :class="gridClass(closingSoon.length)">
+        <ContestCarousel
+          title="Photo contests closing soon"
+          :count="closingSoon.length"
+          :size="closingSoon.length"
+        >
+          <template #note>
+            Deadlines in the next {{ CLOSING_SOON_DAYS }} days. Confirm the exact
+            cut-off time on the official site.
+          </template>
           <ContestPhotoCard
             v-for="contest in closingSoon"
             :key="contest.slug"
@@ -70,7 +65,7 @@
             countdown
             source="closing_soon"
           />
-        </div>
+        </ContestCarousel>
       </div>
     </section>
 
@@ -216,6 +211,7 @@ import ContestsShell from "~/components/contests/ContestsShell.vue";
 import CritiquePromo from "~/components/critique/CritiquePromo.vue";
 import ContestHeroStage from "~/components/contests/ContestHeroStage.vue";
 import ContestPhotoCard from "~/components/contests/ContestPhotoCard.vue";
+import ContestCarousel from "~/components/contests/ContestCarousel.vue";
 import ContestDotCalendar from "~/components/contests/ContestDotCalendar.vue";
 import ContestFilters from "~/components/contests/ContestFilters.vue";
 import ContestTimeline from "~/components/contests/ContestTimeline.vue";
@@ -239,22 +235,19 @@ import {
 import { trackUserAction } from "~/utils/analytics";
 import { seoConfig } from "~/config/seo";
 
-const FEATURED_CAP = 9;
-
 const { contests, today, failed } = await useContests();
 
 const filter = reactive(emptyContestFilter());
-const showAllFeatured = ref(false);
 
 const statusOf = (contest) => contestStatus(contest, today.value);
 const isLive = (contest) => ["open", "upcoming"].includes(statusOf(contest));
 const byDeadline = (a, b) => a.facts.deadline.localeCompare(b.facts.deadline);
 
-// Featured contests taking entries now or soon, the next date first. A last
-// row left short is completed with other contests taking entries (those with
-// an image first), or trimmed when there are not enough. Before any date is
-// confirmed, the featured list itself fills the grid.
-const FEATURED_PER_ROW = 3;
+// Featured contests taking entries now or soon, the next date first, in a
+// one-row carousel. Fewer than a row's worth are topped up with other
+// contests taking entries (those with an image first). Before any date is
+// confirmed, the featured list itself fills the row.
+const FEATURED_MIN = 3;
 const byNextDate = (a, b) =>
   (a.facts.deadline ?? contestKeyDate(a, today.value)).localeCompare(
     b.facts.deadline ?? contestKeyDate(b, today.value),
@@ -263,35 +256,16 @@ const byNextDate = (a, b) =>
 const featured = computed(() => {
   const picked = contests.value.filter((c) => c.featured);
   const live = picked.filter(isLive).sort(byNextDate);
-  if (!live.length) return fullRows(picked.slice().sort((a, b) => a.name.localeCompare(b.name)));
+  if (!live.length) return picked.slice().sort((a, b) => a.name.localeCompare(b.name));
 
   const others = contests.value.filter((c) => !c.featured && isLive(c)).sort(byNextDate);
   const fillers = [...others.filter((c) => c.imageUrl), ...others.filter((c) => !c.imageUrl)];
-  const missing = (FEATURED_PER_ROW - (live.length % FEATURED_PER_ROW)) % FEATURED_PER_ROW;
-  return fullRows([...live, ...fillers.slice(0, missing)]);
+  return [...live, ...fillers.slice(0, Math.max(0, FEATURED_MIN - live.length))];
 });
-
-// One or two cards have their own layouts; from three on, only complete rows.
-function fullRows(list) {
-  if (list.length < FEATURED_PER_ROW) return list;
-  return list.slice(0, list.length - (list.length % FEATURED_PER_ROW));
-}
-
-const visibleFeatured = computed(() =>
-  showAllFeatured.value
-    ? featured.value
-    : featured.value.slice(0, FEATURED_CAP),
-);
 
 const closingSoon = computed(() =>
   contests.value.filter((c) => isClosingSoon(c, today.value)).sort(byDeadline),
 );
-
-// Two or four cards read better as pairs than as a row of three with a gap.
-function gridClass(count) {
-  if (count === 1) return "pcl-grid--one";
-  return count === 2 || count === 4 ? "pcl-grid--two" : "";
-}
 
 const filtered = computed(() =>
   contests.value.filter((c) => matchesContestFilter(c, filter)),
@@ -390,26 +364,6 @@ function trackPicks(where) {
 /* The banner sits between the hero and the first block: half the gap. */
 .pcl-promo {
   padding-bottom: 0;
-}
-
-.pcl-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(14px, 1.6vw, 22px);
-}
-
-.pcl-grid--two {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.pcl-grid--one {
-  grid-template-columns: minmax(0, 720px);
-}
-
-.pcl-more {
-  display: flex;
-  justify-content: center;
-  margin-top: clamp(24px, 3vw, 40px);
 }
 
 /* clip, not hidden: a scroll container would stop the month names from sticking. */
@@ -518,26 +472,8 @@ function trackPicks(where) {
 }
 
 @media (max-width: 1023px) {
-  .pcl-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .pcl-finder__top.has-overview,
   .pcl-facts {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Two columns: an odd featured card would sit alone on the last row. */
-@media (min-width: 641px) and (max-width: 1023px) {
-  .pcl-grid--featured > :last-child:nth-child(odd):not(:first-child) {
-    display: none;
-  }
-}
-
-@media (max-width: 640px) {
-  .pcl-grid,
-  .pcl-grid--two {
     grid-template-columns: 1fr;
   }
 }
