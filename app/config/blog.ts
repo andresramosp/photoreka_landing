@@ -77,10 +77,12 @@ export const blogPosts: BlogPost[] = [
       "Pictoreka, AI organizer for illustrators, illustration organizer, organize art references, reference library for artists, AI app for illustrators, comic artist portfolio, concept art reference library",
     category: "Inside Photoreka",
     tags: ["Pictoreka", "Illustration", "Reference Library", "Announcement"],
-    coverImage: "/blog/pictoreka_search.webp",
+    coverImage: "/blog/pictoreka_scores.webp",
     publishedAt: "2026-12-05",
-    readingMinutes: 4,
+    updatedAt: "2026-12-05",
+    readingMinutes: 7,
     author: { name: "Photoreka Team", role: "Product" },
+    toc: true,
     content: [
       {
         type: "p",
@@ -99,7 +101,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        html: "An illustration isn't judged like a photograph. A picture book spread has to leave room for text, a comic page has to read in order, a cover has to work at thumbnail size, and a sketch is a different object from a final. Illustrators also live with two archives at once: the work they made and the references they collect, which no tool should ever rank together. Bolting that onto a photo app would have made both worse, so Pictoreka has its own analysis, its own criteria and its own library.",
+        html: "An illustration isn't judged like a photograph. A picture book spread has to leave room for text, a comic page has to read in order, a cover has to work at thumbnail size, and a sketch is a different object from a final. None of that is about light or the decisive moment, which is what Photoreka's analysis is built to read.",
+      },
+      {
+        type: "p",
+        html: "Illustrators also live with two archives at once: the work they made and the references they collect, often in the same folders. A tool that ranks them together would tell you a museum painting beats your own sketch, which is true and useless. Bolting all of that onto a photo app would have made both apps worse, so Pictoreka has its own analysis, its own criteria and its own library.",
       },
       {
         type: "h2",
@@ -107,21 +113,110 @@ export const blogPosts: BlogPost[] = [
         id: "what-pictoreka-does",
       },
       {
-        type: "list",
-        items: [
-          "<strong>Your work and your references, kept apart.</strong> Both are analyzed and searchable, but rankings, reports and portfolios only measure your own work. A reference can carry the artist's credit and the link to where you found it (<a href='https://www.pictoreka.com/reference-library/'>reference library</a>).",
-          "<strong>Search by description.</strong> Type what you remember, such as 'an old man sharing a bench with a crow', in Broad, Adaptive or Precise mode, across your work, your references or both (<a href='https://www.pictoreka.com/illustration-search/'>illustration search</a>).",
-          "<strong>Scores for illustration.</strong> Craft, Composition, Aesthetics and Originality, plus Story, Concept, Humor and Readability where they apply, read through six market lenses: General, Picture book, Editorial, Covers, Comic and Concept art (<a href='https://www.pictoreka.com/illustration-scoring/'>illustration scoring</a>).",
-          "<strong>Characters and lettering.</strong> Recurring characters are grouped across pieces, and visible text is transcribed, so you can find every page where a character appears (<a href='https://www.pictoreka.com/characters-and-texts/'>characters and texts</a>).",
-          "<strong>A map of the archive.</strong> Pieces placed next to the ones they resemble, by story, context, color or technique, which you can share as a link or embed (<a href='https://www.pictoreka.com/interactive-illustration-gallery/'>interactive illustration gallery</a>).",
-          "<strong>Moodboards, portfolios and a chat.</strong> Build a board from a theme with your own pieces and references, assemble a portfolio and publish it, or ask the chat about your library (<a href='https://www.pictoreka.com/illustration-moodboard/'>moodboards</a>, <a href='https://www.pictoreka.com/illustration-portfolio-builder/'>portfolio builder</a>).",
-        ],
+        type: "p",
+        html: "You bring your pieces (JPEG, PNG, WebP, GIF, SVG or PSD, from sketches and roughs to finals) and mark each one as your work or a reference. Pictoreka reads every piece: what kind of piece it is (spread, cover, comic page, poster, lettering…), how finished, the technique, style, palette, any visible text and the characters in it. No manual tagging. Then the tools below work on that reading.",
+      },
+      {
+        type: "h3",
+        text: "Your Work and Your References, Kept Apart",
+        id: "work-and-references",
+      },
+      {
+        type: "p",
+        html: "Your work and your references live in two libraries. Both are analyzed, so you can search them, compare them and see them on the map, but rankings, reports and portfolios only ever measure your own work. Reference scores start hidden; if you turn them on, references are ranked among themselves, never against you. Each reference can carry the artist's credit and the link to where you found it, so the source travels with the image (<a href='https://www.pictoreka.com/reference-library/'>reference library</a>).",
       },
       {
         type: "image",
-        alt: "A pencil illustration of an old man eating bread on a park bench with a crow beside him, next to Pictoreka's Scores panel under the Picture book lens: 7.6 out of 10, 64th of 136 finished interior illustrations, with Craft, Composition, Aesthetics and Originality, and Story, Concept, Humor and Readability as bonus criteria",
-        caption: "One piece scored under the Picture book lens, with its place among the artist's finished interior illustrations",
-        src: "/blog/pictoreka_scores.webp",
+        alt: "Pictoreka's References library: 59 reference images by other artists, from bird studies and a ship section to manga and pulp comic covers, with scores hidden and the filters panel open on characters, piece type, finish, technique, style, framing, background, text and mood",
+        caption: "The References library: analyzed and filterable, with scores hidden by default",
+        src: "/blog/pictoreka_references.webp",
+      },
+      {
+        type: "h3",
+        text: "Find Any Piece by Describing It",
+        id: "search-by-description",
+      },
+      {
+        type: "p",
+        html: "Type what you remember, the way you'd describe it to a friend: 'an old man sharing a bench with a crow', 'spreads with lots of space for text', 'creature and character design sheets'. Search works across your work, your references or both, in three modes: Broad when you're browsing for a direction, Adaptive for most searches, and Precise when you need exactly what you typed. Chips above the results show how the query was understood, and any result can start a search for similar pieces (<a href='https://www.pictoreka.com/illustration-search/'>illustration search</a>).",
+      },
+      {
+        type: "image",
+        alt: "Pictoreka's search for 'an old man sharing a bench with a crow': results mixing the artist's own pieces and references, each labeled Your work or Reference, with the matched tags of the selected piece in a side panel",
+        caption: "One search across your work and your references, each result labeled",
+        src: "/blog/pictoreka_search.webp",
+      },
+      {
+        type: "h3",
+        text: "Scores Written for Illustration",
+        id: "scores-for-illustration",
+      },
+      {
+        type: "p",
+        html: "Your own pieces are scored from 1 to 10 on four fundamentals (Craft, Composition, Aesthetics and Originality) and four bonus criteria that count only where they apply: Story, Concept, Humor and Readability. A spot illustration without a joke isn't penalized for missing Humor.",
+      },
+      {
+        type: "p",
+        html: "The same piece is then read through six market lenses (General, Picture book, Editorial, Covers, Comic and Concept art), each weighing the criteria the way that market does. Picture book, for example, gives Aesthetics more weight and lets Story count. You can also set your own weights and save them as presets. Every piece shows its place within its group, such as 64th of 136 finished interior illustrations, so you're comparing like with like rather than a sketch with a cover (<a href='https://www.pictoreka.com/illustration-scoring/'>illustration scoring</a>).",
+      },
+      {
+        type: "callout",
+        variant: "tip",
+        title: "A score is a lens, not a verdict",
+        html: "Art is subjective, and the scores don't pretend otherwise. They're most useful for sorting a large archive quickly, spotting your strongest pieces for a specific market and seeing how your work changes over time, not for deciding whether a piece is good.",
+      },
+      {
+        type: "h3",
+        text: "Your Archive on a Map",
+        id: "map-of-the-archive",
+      },
+      {
+        type: "p",
+        html: "The Map lays out your whole library at once, every piece placed next to the ones it resembles. Switch the reading between General, Narrative, Contextual, Chromatic and Technical and the map rearranges: by what the pieces tell, where they're set, their color or how they were made. Guides label each dense area, so the clusters of your archive (the lettering, the sketchbook pages, the night scenes) show themselves without any tagging.",
+      },
+      {
+        type: "image",
+        alt: "Pictoreka's Map of a demo archive: 657 pieces arranged by visual similarity, with labeled zones such as open sketchbook, bookshelves, urban environment, foliage, hills, headline, flat field and ocean",
+        caption: "657 pieces laid out by similarity, with each dense zone labeled",
+        src: "/blog/pictoreka_map.webp",
+      },
+      {
+        type: "p",
+        html: "You can share your map as a link or embed it on your website. Visitors explore it without an account, and only your own work is published, never your references (<a href='https://www.pictoreka.com/interactive-illustration-gallery/'>interactive illustration gallery</a>).",
+      },
+      {
+        type: "h3",
+        text: "Characters and Lettering",
+        id: "characters-and-lettering",
+      },
+      {
+        type: "p",
+        html: "If you draw the same fox across a picture book, a poster and a dozen sketches, Pictoreka groups those appearances into one character. You name it, merge two groups that turn out to be the same, or split one that isn't, and from then on you can open every piece where it appears. Visible text is transcribed too, with its role (headline, subheading, text in the scene) and language, so a word you lettered years ago is one search away (<a href='https://www.pictoreka.com/characters-and-texts/'>characters and texts</a>).",
+      },
+      {
+        type: "image",
+        alt: "A poster titled Drawing Animals with a fox, a crow and a seal, the fox outlined on the image; beside it, the piece's details and its characters (Mr Fox, in 6 pieces; a black crow, in 3) and the transcribed text: Drawing Animals, headline, English; Tuesday 6 PM Art School, subheading",
+        caption: "A character outlined on the piece, with its other appearances and the transcribed lettering",
+        src: "/blog/pictoreka_characters.webp",
+      },
+      {
+        type: "h3",
+        text: "Moodboards, Portfolios and a Chat",
+        id: "moodboards-portfolios-chat",
+      },
+      {
+        type: "p",
+        html: "A moodboard can mix your own pieces and your references. Give it a theme and Pictoreka fills it from your library; Arrange lays it out in rows with similar pieces together, and the board's own chat helps you split it into groups (<a href='https://www.pictoreka.com/illustration-moodboard/'>moodboards</a>).",
+      },
+      {
+        type: "image",
+        alt: "A Pictoreka moodboard: vintage travel and event posters arranged in rows on the left, bold lettering posters and smaller pieces on the right, with the Add, Theme, Arrange and Chat buttons above",
+        caption: "A moodboard arranged into rows, with its theme, arrange and chat tools",
+        src: "/blog/pictoreka_moodboard.webp",
+      },
+      {
+        type: "p",
+        html: "Portfolios work only with your own work: pick the pieces by hand, build one with the chat, or let Pictoreka propose a selection from a theme, then reorder it, export it as PDF, JPEG or ZIP, or publish it as a page of your own (<a href='https://www.pictoreka.com/illustration-portfolio-builder/'>portfolio builder</a>). And the chat answers questions about your whole library, such as 'which are my strongest interior illustrations?', always telling your work and your references apart (<a href='https://www.pictoreka.com/illustration-chat/'>illustration chat</a>).",
       },
       {
         type: "h2",
